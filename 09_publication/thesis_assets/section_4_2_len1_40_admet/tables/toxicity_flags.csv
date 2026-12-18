@@ -1,0 +1,11 @@
+﻿seq_id,sequence,length,cpg_count,has_cpg,max_homopolymer_run,developability_penalty,hit_id,hit_def,evalue,blast_identity_pct,blast_query_coverage,blast_align_length,human_blast_hit,toxicity_flag,toxicity_label
+APT_00,TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT,32,0,False,32,7.1,,NO_HIT,,0.0,0.0,0,False,False,T: none
+APT_01,TTTTTTTTTTTTTTTTTTT,19,0,False,19,3.85,,NO_HIT,,0.0,0.0,0,False,False,T: none
+APT_02,TAATACCCCCCTTCGGTGCTTTGCACCGAAGGGGGGG,37,2,True,7,0.5,gi|8977608|emb|AL137017.9|,"Human DNA sequence from clone RP11-120J1 on chromosome 9, complete sequence",1.55983,0.9545454545454546,0.5945945945945946,22,True,True,T: CpG=2; BLAST 22nt/95%/59%cov
+APT_03,TTTTTTTTTTTTTT,14,0,False,14,2.6,,NO_HIT,,0.0,0.0,0,False,False,T: none
+APT_04,ATAATACCCCCCTTCGGTGCTTTGCACCGAAGGGGGGG,38,2,True,7,0.5,gi|47077238|dbj|AK131389.1|,"Homo sapiens cDNA FLJ16467 fis, clone BRHIP2026877",21.114,1.0,0.4473684210526316,17,True,True,T: CpG=2; BLAST 17nt/100%/45%cov
+APT_05,TAATGCCCCCCTTTCGGTGCTTTTGCACCGAAGGGGGGT,39,2,True,6,0.25,gi|5091645|gb|AC005235.2|,"Homo sapiens BAC clone RP11-439M9 from 2, complete sequence",21.114,1.0,0.4358974358974359,17,True,True,T: CpG=2; BLAST 17nt/100%/44%cov
+APT_06,TAATACCCCCTTCGGTGCTTTTGCACCAAGGGGGGGGT,38,1,True,8,0.75,gi|15789215|gb|AC080135.16|,Homo sapiens 3 BAC RP11-782A22 (Roswell Park Cancer Institute Human BAC Library) complete sequence,21.114,0.9166666666666666,0.631578947368421,24,True,True,T: CpG=1; BLAST 24nt/92%/63%cov
+APT_07,AAAAAAAAAAAAA,13,0,False,13,2.35,,NO_HIT,,0.0,0.0,0,False,False,T: none
+APT_08,ATACCCCCTTCGGTGCTTTGCACCGAAGGGGGGGT,35,2,True,7,0.5,gi|8977608|emb|AL137017.9|,"Human DNA sequence from clone RP11-120J1 on chromosome 9, complete sequence",1.2132,0.9545454545454546,0.6285714285714286,22,True,True,T: CpG=2; BLAST 22nt/95%/63%cov
+APT_09,ATGGGTCCTAGGACCCT,17,0,False,3,0.0,gi|21240682|gb|AC010619.7|,"Homo sapiens chromosome 19 clone CTD-3148I10, complete sequence",22.1087,1.0,0.9411764705882352,16,True,True,T: BLAST 16nt/100%/94%cov

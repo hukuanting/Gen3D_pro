@@ -1,0 +1,2 @@
+﻿sequence,all_site_score,min_compatibility_score,mean_compatibility_score,D_S1__top_residues,D_S1__top_xlock_features,D_S1__largest_occlusion_drop,D_S1__best_counterfactual_gain
+CAGCTCAGAAGCTTGATCCTGTGAGCGAAAATCCGGAGTAGAGGAGCAGCTGGGTGCTGACTCGAAGTCGTGCATCTGCA,1.0,1.0,1.0,R15;R13;R28;R14;R41,Planarity;Surface Exposure;Linearity;B-factor (norm);Charge,0.09658050537109375,0.17705440521240234

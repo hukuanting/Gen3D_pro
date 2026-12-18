@@ -1,0 +1,253 @@
+{
+  "checks": {
+    "aptadb_distinct_molecules_with_linked_interaction": 1256,
+    "aptadb_molecules_without_linked_interaction": 37,
+    "structure_files_not_indexed_by_stem": 4,
+    "structure_rows_without_matching_filename": 0,
+    "title_mentions_not_validated_nanobody_labels": 1
+  },
+  "groups": [
+    {
+      "count": 897,
+      "evidence": "material_annotation",
+      "location": "local",
+      "material": "DNA",
+      "partner": "unclassified",
+      "role": "nucleotide_aptamer",
+      "source": "UTexas",
+      "unit": "database_row",
+      "variant": "as_labelled"
+    },
+    {
+      "count": 12,
+      "evidence": "material_annotation",
+      "location": "local",
+      "material": "DNA",
+      "partner": "unclassified",
+      "role": "nucleotide_aptamer",
+      "source": "UTexas",
+      "unit": "database_row",
+      "variant": "modified"
+    },
+    {
+      "count": 438,
+      "evidence": "material_annotation",
+      "location": "local",
+      "material": "RNA",
+      "partner": "unclassified",
+      "role": "nucleotide_aptamer",
+      "source": "UTexas",
+      "unit": "database_row",
+      "variant": "as_labelled"
+    },
+    {
+      "count": 145,
+      "evidence": "material_annotation",
+      "location": "local",
+      "material": "RNA",
+      "partner": "unclassified",
+      "role": "nucleotide_aptamer",
+      "source": "UTexas",
+      "unit": "database_row",
+      "variant": "modified"
+    },
+    {
+      "count": 3,
+      "evidence": "material_annotation",
+      "location": "local",
+      "material": "XNA",
+      "partner": "unclassified",
+      "role": "nucleotide_aptamer",
+      "source": "UTexas",
+      "unit": "database_row",
+      "variant": "as_labelled"
+    },
+    {
+      "count": 1029,
+      "evidence": "material_annotation",
+      "location": "local",
+      "material": "DNA",
+      "partner": "unclassified",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "molecule_record"
+    },
+    {
+      "count": 264,
+      "evidence": "material_annotation",
+      "location": "local",
+      "material": "RNA",
+      "partner": "unclassified",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "molecule_record"
+    },
+    {
+      "count": 184,
+      "evidence": "reported_interaction",
+      "location": "local",
+      "material": "DNA",
+      "partner": "cell",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "interaction_record"
+    },
+    {
+      "count": 293,
+      "evidence": "reported_interaction",
+      "location": "local",
+      "material": "DNA",
+      "partner": "molecule",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "interaction_record"
+    },
+    {
+      "count": 109,
+      "evidence": "reported_interaction",
+      "location": "local",
+      "material": "DNA",
+      "partner": "other",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "interaction_record"
+    },
+    {
+      "count": 475,
+      "evidence": "reported_interaction",
+      "location": "local",
+      "material": "DNA",
+      "partner": "protein",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "interaction_record"
+    },
+    {
+      "count": 5,
+      "evidence": "reported_interaction",
+      "location": "local",
+      "material": "RNA",
+      "partner": "cell",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "interaction_record"
+    },
+    {
+      "count": 100,
+      "evidence": "reported_interaction",
+      "location": "local",
+      "material": "RNA",
+      "partner": "molecule",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "interaction_record"
+    },
+    {
+      "count": 20,
+      "evidence": "reported_interaction",
+      "location": "local",
+      "material": "RNA",
+      "partner": "other",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "interaction_record"
+    },
+    {
+      "count": 164,
+      "evidence": "reported_interaction",
+      "location": "local",
+      "material": "RNA",
+      "partner": "protein",
+      "role": "nucleotide_aptamer",
+      "source": "AptaDB",
+      "unit": "interaction_record"
+    },
+    {
+      "count": 5748,
+      "dna_present": true,
+      "evidence": "composition",
+      "location": "local",
+      "material": "unclassified",
+      "partner": "unclassified",
+      "protein_count_band": "1",
+      "rna_present": false,
+      "role": "unassigned",
+      "source": "local_structure_index",
+      "unit": "index_row"
+    },
+    {
+      "count": 481,
+      "dna_present": true,
+      "evidence": "composition",
+      "location": "local",
+      "material": "unclassified",
+      "partner": "unclassified",
+      "protein_count_band": "1",
+      "rna_present": true,
+      "role": "unassigned",
+      "source": "local_structure_index",
+      "unit": "index_row"
+    },
+    {
+      "count": 2304,
+      "dna_present": true,
+      "evidence": "composition",
+      "location": "local",
+      "material": "unclassified",
+      "partner": "unclassified",
+      "protein_count_band": "2+",
+      "rna_present": false,
+      "role": "unassigned",
+      "source": "local_structure_index",
+      "unit": "index_row"
+    },
+    {
+      "count": 857,
+      "dna_present": true,
+      "evidence": "composition",
+      "location": "local",
+      "material": "unclassified",
+      "partner": "unclassified",
+      "protein_count_band": "2+",
+      "rna_present": true,
+      "role": "unassigned",
+      "source": "local_structure_index",
+      "unit": "index_row"
+    },
+    {
+      "citation": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12973472/",
+      "count": 76599,
+      "distinct_pdb_entries_reported": 23954,
+      "evidence": "published_aggregate",
+      "location": "publication_only",
+      "material": "protein",
+      "partner": "protein",
+      "role": "heterodimer_partner",
+      "snapshot": "2025-10",
+      "source": "NAStructuralDB Table 2",
+      "unit": "complex_structure"
+    },
+    {
+      "citation": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12973472/",
+      "count": 2768,
+      "distinct_pdb_entries_reported": 1469,
+      "evidence": "published_aggregate",
+      "location": "publication_only",
+      "material": "protein",
+      "partner": "antigen",
+      "role": "nanobody",
+      "snapshot": "2025-10",
+      "source": "NAStructuralDB Table 2",
+      "unit": "complex_structure"
+    }
+  ],
+  "interpretation": "Non-additive counts. No claim of site-specific binding or of training availability.",
+  "schema_version": 1,
+  "sha256": {
+    "01_raw_data/finetune/raw/aptadb_aptamer.csv": "9d3ab029d1de4408d2406051a68bc0e6da347ee1be1838aee9c938ca3f3fb464",
+    "01_raw_data/finetune/raw/aptadb_interaction.csv": "6dbd97f20fa6f98d359d697713c43032d5a6a3c1a400d80ef28a150d676dff86",
+    "01_raw_data/finetune/raw/utexas_aptamers.csv": "2545d2582fadc174c8382cc426108c69036eb48a6fcec22c470df0c0e4979f9b",
+    "01_raw_data/rcsb/pdb_complexes/download_metadata.csv": "aa96dac88850fe60cce4a9fddcd7b4d5169b7b2711184781137595176a07c553",
+    "07_validation/evidence_catalog/published_counts.json": "163595ac38fcc0bbe71b465464479d80e8aa7e02a759b88b9a727278bf443f41"
+  }
+}

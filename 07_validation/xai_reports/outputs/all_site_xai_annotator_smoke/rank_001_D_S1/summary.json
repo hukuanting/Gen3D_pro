@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "sequence": "CAGCTCAGAAGCTTGATCCTGTGAGCGAAAATCCGGAGTAGAGGAGCAGCTGGGTGCTGACTCGAAGTCGTGCATCTGCA",
+    "sample_id": "site_graph",
+    "baseline_compatibility": 5.925728797912598,
+    "baseline_kd_proxy": 0.343400776386261,
+    "top_residues": [
+      "R15",
+      "R13",
+      "R28",
+      "R14",
+      "R41"
+    ],
+    "top_xlock_features": [
+      "Planarity",
+      "Surface Exposure",
+      "Linearity",
+      "B-factor (norm)",
+      "Charge"
+    ],
+    "largest_occlusion_drop": 0.09658050537109375,
+    "best_counterfactual_gain": 0.17705440521240234,
+    "interpretation": "Top residues are model hotspots for this fixed aptamer-site pair. Occlusion drops are stronger intervention evidence than attention alone."
+  },
+  "gnnexplainer": {
+    "status": "disabled",
+    "reason": "--gnnexplainer-epochs was 0"
+  }
+}

@@ -1,0 +1,605 @@
+{
+ "generated": "2026-12-14T16:46:34+00:00",
+ "scanner_version": 2,
+ "datasets": {
+  "legacy_dna": {
+   "files": 9394,
+   "expected_files": null,
+   "bytes": 16851659111,
+   "uncompressed_bytes": 16851659111,
+   "status": {
+    "ok": 9390,
+    "failed": 4
+   },
+   "issue_codes": {
+    "invalid_id": 4,
+    "id_mismatch": 4,
+    "truncated": 1
+   },
+   "not_scanned": 0,
+   "inventory_mismatch": 0,
+   "full_parse": {
+    "ok": 250
+   },
+   "parse_atom_mismatch": 0,
+   "checks": {
+    "file count": true,
+    "ids.txt and manifest.csv agree with disk": true,
+    "every file scanned in its current state": true,
+    "no failed or missing file": false,
+    "no failed full parse": true,
+    "full parse accounts for every atom row": true
+   },
+   "passed": false
+  },
+  "protein_dna": {
+   "files": 9260,
+   "expected_files": 9260,
+   "bytes": 3463129510,
+   "uncompressed_bytes": 14935032606,
+   "status": {
+    "ok": 9259,
+    "warning": 1
+   },
+   "issue_codes": {
+    "coarse_grained": 1
+   },
+   "not_scanned": 0,
+   "inventory_mismatch": 0,
+   "full_parse": {
+    "ok": 273
+   },
+   "parse_atom_mismatch": 0,
+   "checks": {
+    "file count": true,
+    "ids.txt and manifest.csv agree with disk": true,
+    "every file scanned in its current state": true,
+    "no failed or missing file": true,
+    "no failed full parse": true,
+    "full parse accounts for every atom row": true
+   },
+   "passed": true
+  },
+  "protein_rna": {
+   "files": 6550,
+   "expected_files": 6550,
+   "bytes": 14294972735,
+   "uncompressed_bytes": 66818222096,
+   "status": {
+    "ok": 6550
+   },
+   "issue_codes": {},
+   "not_scanned": 0,
+   "inventory_mismatch": 0,
+   "full_parse": {
+    "ok": 251
+   },
+   "parse_atom_mismatch": 0,
+   "checks": {
+    "file count": true,
+    "ids.txt and manifest.csv agree with disk": true,
+    "every file scanned in its current state": true,
+    "no failed or missing file": true,
+    "no failed full parse": true,
+    "full parse accounts for every atom row": true
+   },
+   "passed": true
+  },
+  "protein_protein": {
+   "files": 57176,
+   "expected_files": 57176,
+   "bytes": 28245950138,
+   "uncompressed_bytes": 120144594224,
+   "status": {
+    "ok": 57134,
+    "warning": 42
+   },
+   "issue_codes": {
+    "coarse_grained": 42
+   },
+   "not_scanned": 0,
+   "inventory_mismatch": 0,
+   "full_parse": {
+    "ok": 453,
+    "skipped": 1
+   },
+   "parse_atom_mismatch": 0,
+   "checks": {
+    "file count": true,
+    "ids.txt and manifest.csv agree with disk": true,
+    "every file scanned in its current state": true,
+    "no failed or missing file": true,
+    "no failed full parse": true,
+    "full parse accounts for every atom row": true
+   },
+   "passed": true
+  },
+  "protein_dna_rna": {
+   "files": 1704,
+   "expected_files": 1704,
+   "bytes": 1626003578,
+   "uncompressed_bytes": 7396992094,
+   "status": {
+    "ok": 1703,
+    "warning": 1
+   },
+   "issue_codes": {
+    "coarse_grained": 1
+   },
+   "not_scanned": 0,
+   "inventory_mismatch": 0,
+   "full_parse": {
+    "ok": 250
+   },
+   "parse_atom_mismatch": 0,
+   "checks": {
+    "file count": true,
+    "ids.txt and manifest.csv agree with disk": true,
+    "every file scanned in its current state": true,
+    "no failed or missing file": true,
+    "no failed full parse": true,
+    "full parse accounts for every atom row": true
+   },
+   "passed": true
+  }
+ },
+ "shared_entries": [
+  {
+   "a": "legacy_dna",
+   "b": "protein_dna",
+   "entries": 8044,
+   "same": 7342
+  },
+  {
+   "a": "legacy_dna",
+   "b": "protein_dna_rna",
+   "entries": 1338,
+   "same": 1194
+  },
+  {
+   "a": "legacy_dna",
+   "b": "protein_rna",
+   "entries": 6,
+   "same": 0
+  }
+ ],
+ "problems": [
+  {
+   "dataset": "legacy_dna",
+   "pdb_id": "TEMP_8HNI",
+   "status": "failed",
+   "errors": {
+    "invalid_id": "file name 'TEMP_8HNI' is not a PDB ID",
+    "id_mismatch": "file TEMP_8HNI; data block '8HNI'; _entry.id '8HNI'"
+   },
+   "warnings": {}
+  },
+  {
+   "dataset": "legacy_dna",
+   "pdb_id": "TEMP_7YI5",
+   "status": "failed",
+   "errors": {
+    "invalid_id": "file name 'TEMP_7YI5' is not a PDB ID",
+    "id_mismatch": "file TEMP_7YI5; data block '7YI5'; _entry.id '7YI5'"
+   },
+   "warnings": {}
+  },
+  {
+   "dataset": "legacy_dna",
+   "pdb_id": "TEMP_7SU3",
+   "status": "failed",
+   "errors": {
+    "invalid_id": "file name 'TEMP_7SU3' is not a PDB ID",
+    "id_mismatch": "file TEMP_7SU3; data block '7SU3'; _entry.id '7SU3'"
+   },
+   "warnings": {}
+  },
+  {
+   "dataset": "legacy_dna",
+   "pdb_id": "TEMP_8XAX",
+   "status": "failed",
+   "errors": {
+    "invalid_id": "file name 'TEMP_8XAX' is not a PDB ID",
+    "id_mismatch": "file TEMP_8XAX; data block '8XAX'; _entry.id '8XAX'",
+    "truncated": "file ends with b'ATOM   39906 C  CB    . ILE M  2 251 ? 123.157 152.774 221.1'"
+   },
+   "warnings": {}
+  },
+  {
+   "dataset": "protein_dna",
+   "pdb_id": "9A8W",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZL",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZ3",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZ1",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZK",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZ2",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZP",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A02",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A0E",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A01",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A05",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZQ",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZA",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A0T",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A16",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A15",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A17",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A19",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A0Z",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A1I",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A1J",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A12",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A11",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A10",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A2A",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A2B",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A2C",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A3S",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZB",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "8ZZC",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8I",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8P",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8Q",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8O",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8U",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9AAA",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8T",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8M",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A1P",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8K",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A25",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8N",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_protein",
+   "pdb_id": "9A8L",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  },
+  {
+   "dataset": "protein_dna_rna",
+   "pdb_id": "9A0D",
+   "status": "warning",
+   "errors": {},
+   "warnings": {
+    "coarse_grained": "integrative model made of spheres; it has no atom coordinates"
+   }
+  }
+ ]
+}

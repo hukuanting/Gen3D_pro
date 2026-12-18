@@ -1,0 +1,128 @@
+{
+  "latent_space": {
+    "status": "completed",
+    "n_samples": 958,
+    "n_clusters": 6,
+    "silhouette": 0.2953959499345479
+  },
+  "kd_behavior": {
+    "status": "completed",
+    "n": 717,
+    "pearson_raw_vs_log10_kd": 0.5507143562863104,
+    "spearman_raw_vs_log10_kd": 0.5631944180286036,
+    "calibration_slope": 1.3024922017354916,
+    "calibration_intercept": 1.1414318778598818
+  },
+  "embedding_modality": {
+    "status": "completed",
+    "metrics": {
+      "site_emb": {
+        "pearson": 0.4436414585512528,
+        "spearman": 0.41657689553651556,
+        "mae": 0.7692500736795427,
+        "uncertainty_abs_residual_spearman": 0.22781418479914411,
+        "n": 717,
+        "embedding_dim": 256,
+        "pca_var1": 0.13041523098945618,
+        "pca_var2": 0.11861157417297363
+      },
+      "dna_emb": {
+        "pearson": 0.49544846255521074,
+        "spearman": 0.44650239765179706,
+        "mae": 0.748082964752692,
+        "uncertainty_abs_residual_spearman": 0.23739935524358952,
+        "n": 717,
+        "embedding_dim": 80,
+        "pca_var1": 0.2782262861728668,
+        "pca_var2": 0.16828708350658417
+      },
+      "joint_emb": {
+        "pearson": 0.5172691444155771,
+        "spearman": 0.47950725031776953,
+        "mae": 0.7296127986101862,
+        "uncertainty_abs_residual_spearman": 0.3094924064285742,
+        "n": 717,
+        "embedding_dim": 336,
+        "pca_var1": 0.11482799798250198,
+        "pca_var2": 0.09219163656234741
+      }
+    },
+    "best_modality": "joint_emb",
+    "uncertainty_abs_residual_spearman": 0.3094924064285742
+  },
+  "feature_attribution": {
+    "status": "completed",
+    "n_samples": 100,
+    "top_features": [
+      {
+        "feature": "Surface Exposure",
+        "mean_abs_attribution": 0.9159721775558631,
+        "signed_mean_attribution": 0.1451487466378566
+      },
+      {
+        "feature": "Charge",
+        "mean_abs_attribution": 0.5303767245237188,
+        "signed_mean_attribution": 0.16613560609343597
+      },
+      {
+        "feature": "B-factor (norm)",
+        "mean_abs_attribution": 0.4616446727966391,
+        "signed_mean_attribution": 0.38842898743692345
+      },
+      {
+        "feature": "AA_ARG",
+        "mean_abs_attribution": 0.21039278688464005,
+        "signed_mean_attribution": -0.018750455629021147
+      },
+      {
+        "feature": "Density",
+        "mean_abs_attribution": 0.14741136746865868,
+        "signed_mean_attribution": -0.022224776378707088
+      },
+      {
+        "feature": "AA_ALA",
+        "mean_abs_attribution": 0.11028048289276468,
+        "signed_mean_attribution": -0.015346154321794297
+      },
+      {
+        "feature": "AA_HIS",
+        "mean_abs_attribution": 0.09748491772322035,
+        "signed_mean_attribution": -0.03020359843117736
+      },
+      {
+        "feature": "Aromaticity",
+        "mean_abs_attribution": 0.09612566635931491,
+        "signed_mean_attribution": -0.014332137283632349
+      },
+      {
+        "feature": "AA_LEU",
+        "mean_abs_attribution": 0.08006857217594308,
+        "signed_mean_attribution": -0.019617811969021803
+      },
+      {
+        "feature": "AA_PHE",
+        "mean_abs_attribution": 0.07396431880769523,
+        "signed_mean_attribution": 0.007246682932098667
+      }
+    ],
+    "has_test_xlocks": true
+  },
+  "attention": {
+    "status": "completed"
+  },
+  "protein_property": {
+    "status": "completed",
+    "n_rows": 717,
+    "n_properties": 14
+  },
+  "sequence_property": {
+    "status": "completed",
+    "n_rows": 717,
+    "sequence_column": "aptamer_sequence_model"
+  },
+  "e2e_behavior": {
+    "status": "completed",
+    "n_cases": 7,
+    "n_sites": 2
+  }
+}

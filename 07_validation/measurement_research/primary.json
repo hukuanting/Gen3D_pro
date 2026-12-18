@@ -1,0 +1,273 @@
+{
+  "retrieved": "2026-12-12",
+  "scope": "Transcribed numerical observations from public articles. Within-table order only. No sequence or residue identifiers. Values are published estimates, not independent replicates.",
+  "thrombin": {
+    "1741036": {
+      "year": 1992,
+      "citation": "Bock et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1741036/",
+      "location": "Abstract",
+      "range_nm": [
+        25,
+        200
+      ],
+      "note": "文獻提供一個跨樣本範圍。不能把兩個相同中點計作兩次量測。"
+    },
+    "7518917": {
+      "year": 1994,
+      "citation": "Kubik et al.",
+      "url": "https://academic.oup.com/nar/article-pdf/22/13/2619/7121989/22-13-2619.pdf#page=3",
+      "location": "pp. 2621–2622, Figs. 2–3",
+      "centres_nm": [
+        37,
+        114,
+        9.3,
+        155
+      ],
+      "note": "四個中心值可在原文找到。另有競爭實驗，不能推及其他材料。"
+    },
+    "7519769": {
+      "year": 1994,
+      "citation": "Latham et al.",
+      "url": "https://academic.oup.com/nar/article-pdf/22/14/2817/6317576/22-14-2817.pdf#page=3",
+      "location": "p. 2819, text near Fig. 2",
+      "centres_nm": [
+        800,
+        400,
+        1000
+      ],
+      "note": "採原文三個個體估計，不重計同頁的混合樣本。"
+    },
+    "8179629": {
+      "year": 1994,
+      "citation": "Bracht & Schrör",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8179629/",
+      "location": "Abstract",
+      "note": "摘要確認功能抑制終點。資料庫三筆為 IC50，未核得相同的逐筆濃度，均不換算為 Kd。"
+    },
+    "9368651": {
+      "year": 1997,
+      "citation": "Tasset et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9368651/",
+      "location": "Abstract",
+      "note": "摘要的約值對應到不只一列，沒有逐值認證。原文的競爭與交聯結果支持所研究分子之表位區別。"
+    },
+    "11735341": {
+      "year": 2001,
+      "citation": "White et al.",
+      "url": "https://doi.org/10.1006/mthe.2001.0495",
+      "location": "Results, Fig. 3",
+      "paired_species_nm": [
+        2.8,
+        0.083
+      ],
+      "note": "同列含兩個物種的量測，原文單位分別為 nM 和 pM。單一欄位只保留第一值，排除於人類單一來源組。"
+    },
+    "12557236": {
+      "year": 2003,
+      "citation": "Liu et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12557236/",
+      "location": "Abstract",
+      "centres_nm": [
+        164,
+        240
+      ],
+      "note": "牛來源的兩個數值可核對，未併入人類分析。"
+    },
+    "15914669": {
+      "year": 2005,
+      "citation": "Kato et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1140078/",
+      "location": "Results, Fig. 9",
+      "centres_nm": [
+        4.7
+      ],
+      "note": "原文有一個對得上的中心值，另一個只描述相對結合程度。另設的對照不屬於這兩筆。"
+    },
+    "23374873": {
+      "year": 2013,
+      "citation": "Kasahara et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23374873/",
+      "location": "Abstract",
+      "note": "摘要只支持人類組的數量級，不能逐筆認證四筆人類與一筆大鼠的數值。"
+    }
+  },
+  "thrombin_crystal": {
+    "url": "https://academic.oup.com/nar/article/45/1/461/2605737",
+    "location": "Results on two ternary structures and supplementary crystallographic statistics",
+    "format": "Resolution (angstrom), R work, R free in paper order. Related complexes from one publication.",
+    "observations": [[2.95, 0.155, 0.208], [3.58, 0.208, 0.268]]
+  },
+  "cell_rna": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7103779/",
+    "primary_pdf": "https://iris.cnr.it/retrieve/7c575282-a2c7-486b-b9f3-d8d38b5c4e9d/i%20science%202020.pdf#page=7",
+    "pmid": "32222697",
+    "doi": "10.1016/j.isci.2020.100979",
+    "location": "Table 1, all eight rows × four readouts",
+    "format": "nM, [centre, reported plus/minus]. ND = not detectable. Dash = not determined. Two target readouts followed by two control cell lines. Three independent measurements per reported estimate.",
+    "cells": [
+      [
+        "ND",
+        "ND",
+        "ND",
+        "ND"
+      ],
+      [
+        [
+          59.12,
+          12.93
+        ],
+        [
+          73.02,
+          12.08
+        ],
+        "ND",
+        "ND"
+      ],
+      [
+        [
+          21.91,
+          3.08
+        ],
+        [
+          28.93,
+          9.72
+        ],
+        "ND",
+        [
+          62.98,
+          23.61
+        ]
+      ],
+      [
+        [
+          24.3,
+          4.99
+        ],
+        [
+          23.92,
+          3.59
+        ],
+        "ND",
+        "ND"
+      ],
+      [
+        [
+          9.84,
+          1.63
+        ],
+        [
+          10.77,
+          2.41
+        ],
+        "ND",
+        "ND"
+      ],
+      [
+        [
+          17.17,
+          2.87
+        ],
+        [
+          26.09,
+          3.2
+        ],
+        "ND",
+        "ND"
+      ],
+      [
+        [
+          26.88,
+          3.68
+        ],
+        [
+          37.36,
+          3.5
+        ],
+        "ND",
+        "ND"
+      ],
+      [
+        "ND",
+        "ND",
+        "-",
+        "-"
+      ]
+    ]
+  },
+  "thrombin_readout": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8372783/",
+    "pmid": "34414355",
+    "location": "Mears et al. Tables 2, 3 and 4, all central estimates of Hill K_A (nM)",
+    "format": "Hill half-response concentrations in nM. The three comparisons share materials and must not be pooled. Rows in published order. Table 3 is the paired APCE vs FA comparison. No microscopic Kd assigned.",
+    "table_2": [
+      [
+        25,
+        51.8,
+        30.4,
+        23.7,
+        29.7
+      ],
+      [
+        41.5,
+        49.2,
+        30.5,
+        43.1,
+        37
+      ]
+    ],
+    "table_3": [
+      [
+        37,
+        27.3
+      ],
+      [
+        40.9,
+        45.6
+      ]
+    ],
+    "table_4": [
+      [
+        60.9,
+        49.2
+      ],
+      [
+        39.9,
+        32
+      ]
+    ]
+  },
+  "thrombin_rna": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3636572/",
+    "pmid": "22385910",
+    "location": "Bompiani et al. Results corresponding to Fig. 2, related human proteins explicitly named in text",
+    "format": "Apparent Kd in nM. One literature molecule. The precursor and six related proteins are separate comparisons. Shared denominator. Limits remain strict lower bounds.",
+    "target_nm": 1,
+    "precursor_nm": 10,
+    "other_human_controls_nm": [
+      ">1000",
+      ">1000",
+      ">1000",
+      ">1000",
+      ">1000",
+      ">1000"
+    ]
+  },
+  "nanobody": {
+    "url": "https://www.mdpi.com/1422-0067/24/8/6952",
+    "location": "Tables 2 and 3, single-domain antibodies alone with the same fluorescent protein",
+    "format": "Paired BLI and ITC Kd in nM, converted from M. Three single antibodies in table order. The other Table 2 row uses another protein. The last two Table 3 rows include a second bound antibody.",
+    "table_2_primary_nm": [
+      12.9,
+      30.6,
+      36.8
+    ],
+    "table_3_primary_nm": [
+      289,
+      13.7,
+      199
+    ],
+    "table_2_extra_rows": 1,
+    "table_3_extra_rows": 2
+  }
+}

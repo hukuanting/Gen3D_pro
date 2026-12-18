@@ -1,0 +1,10 @@
+{
+  "python": "3.10.19",
+  "implementation": "CPython",
+  "os": "Windows",
+  "machine": "AMD64",
+  "libraries": "Python standard library only for analysis",
+  "results_sha256": "e1c9f9470b27a30d366cb5bb3d94bd9612f301c610ccdd87618c9e4aa277f968",
+  "random_seed": null,
+  "command": "python -m scripts.measurement_research.study"
+}

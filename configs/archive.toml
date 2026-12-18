@@ -1,0 +1,54 @@
+# Raw structure archive: the one place that says where raw files live and who may read them.
+# Paths are relative to the project root. Set APTAGEN_ARCHIVE_CONFIG to use another file.
+
+[paths]
+# Large archive, kept outside the project. After moving it, change only this line.
+archive_root = "D:/mLab_data/rcsb/complexes_by_type"
+registry = "01_raw_data/bibliography/structure_registry.sqlite3"
+report_dir = "07_validation/archive/reports"
+
+[batch]
+workers = 0               # 0 = CPU count minus 2, at most 16
+retries = 3               # transient I/O errors only; corrupt files are never retried
+backoff_seconds = 0.5
+commit_every = 500
+parse_workers = 4         # a full Biopython parse needs far more memory than a scan
+parse_max_mb = 50         # compressed size above which a full parse is skipped and recorded
+
+# `path` is relative to the project, `folder` to archive_root.
+# `expected` uses the same rule as the RCSB query in download_pdb_complexes.py:
+# [minimum, maximum] number of polymer entities; -1 = no maximum.
+[datasets.legacy_dna]
+path = "01_raw_data/rcsb/pdb_complexes"
+source = "RCSB PDB, uncompressed; directory dated 2025-12-01"
+
+[datasets.protein_dna]
+folder = "protein_dna"
+source = "https://files.rcsb.org/download/{pdb_id}.cif.gz"
+expected_files = 9260
+expected = { protein = [1, -1], dna = [1, -1], rna = [0, 0] }
+
+[datasets.protein_rna]
+folder = "protein_rna"
+source = "https://files.rcsb.org/download/{pdb_id}.cif.gz"
+expected_files = 6550
+expected = { protein = [1, -1], dna = [0, 0], rna = [1, -1] }
+
+[datasets.protein_protein]
+folder = "protein_protein"
+source = "https://files.rcsb.org/download/{pdb_id}.cif.gz"
+expected_files = 57176
+expected = { protein = [2, -1], dna = [0, 0], rna = [0, 0] }
+
+[datasets.protein_dna_rna]
+folder = "protein_dna_rna"
+source = "https://files.rcsb.org/download/{pdb_id}.cif.gz"
+expected_files = 1704
+expected = { protein = [1, -1], dna = [1, -1], rna = [1, -1] }
+
+# Which raw datasets each existing pipeline can interpret. The first entry is its default input.
+# Reading a file is universal; the DNA feature code is not, so it must refuse other categories.
+[pipelines]
+lock_features = ["legacy_dna", "protein_dna", "protein_dna_rna"]
+# 00_extract_DNA.py counts A/C/G/U residues as DNA, so RNA-bearing categories would be mislabelled.
+extract_dna = ["legacy_dna", "protein_dna"]

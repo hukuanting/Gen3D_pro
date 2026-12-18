@@ -1,0 +1,31 @@
+{
+  "n_conditioned_sequences": 1,
+  "n_null_sequences": 1,
+  "target_length": 15,
+  "mean_conditioned_length": 4.0,
+  "mean_null_length": 4.0,
+  "mean_conditioned_gc": 0.5,
+  "mean_null_gc": 0.75,
+  "base_chi2_statistic": NaN,
+  "base_chi2_p_value": null,
+  "mean_position_kl_conditioned_vs_null": 1.8420608394851454,
+  "max_position_kl": 13.81545629613859,
+  "max_kl_position_1based": 2,
+  "conditioned_distinct_1": 0.5,
+  "conditioned_distinct_2": 1.0,
+  "null_distinct_1": 0.75,
+  "null_distinct_2": 1.0,
+  "mean_conditioned_compatibility": 1.7583330869674683,
+  "mean_null_compatibility": 3.7092525959014893,
+  "interpretation": "This is the first causal intervention from the recommendation note: the only intended change is real site conditioning versus a zero site embedding. Larger base-frequency shifts, per-position KL, and scorer differences support the claim that protein context enters DNA generation. Near-zero shifts would indicate mostly site-independent DNA language-model behavior.",
+  "graph_path": "C:\\Users\\User\\Desktop\\mLab\\code\\project\\data\\finetune\\finetune_feature_dataset_per_site\\graphs\\LIT__P00734_1_DNA_COMPLEX__S1.pt",
+  "site_emb_shape": [
+    1,
+    35,
+    256
+  ],
+  "site_mask_shape": [
+    1,
+    35
+  ]
+}

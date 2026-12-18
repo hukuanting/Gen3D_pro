@@ -1,0 +1,49 @@
+{
+  "device": "cuda",
+  "sequence": "TGGGGGCGTAGTGGGTGGGTAGGTGGTGGTGGGGA",
+  "sequence_length": 35,
+  "complex_contact_source": "explainable\\hd22_ans.cif",
+  "af_complex_reference": "explainable\\model_S2_1.cif",
+  "pure_protein_source": "explainable\\thrombin.cif",
+  "site_index": 1,
+  "site_id": "D_S2",
+  "n_site_nodes": 13,
+  "n_contact_nodes": 2,
+  "contact_mean": 0.07446267455816269,
+  "non_contact_mean": 0.07737041264772415,
+  "enrichment_ratio": 0.9624179581049838,
+  "mannwhitney_greater_p_value": 0.6153846153846154,
+  "permutation_p_value": 0.595040495950405,
+  "top_attention_nodes": [
+    {
+      "rank": 1,
+      "label": "R11",
+      "is_contact": false,
+      "mean_attention": 0.1054377481341362
+    },
+    {
+      "rank": 2,
+      "label": "R3",
+      "is_contact": true,
+      "mean_attention": 0.0993858128786087
+    },
+    {
+      "rank": 3,
+      "label": "R8",
+      "is_contact": false,
+      "mean_attention": 0.09234838932752609
+    },
+    {
+      "rank": 4,
+      "label": "R4",
+      "is_contact": false,
+      "mean_attention": 0.09163280576467514
+    },
+    {
+      "rank": 5,
+      "label": "R13",
+      "is_contact": false,
+      "mean_attention": 0.0833093672990799
+    }
+  ]
+}

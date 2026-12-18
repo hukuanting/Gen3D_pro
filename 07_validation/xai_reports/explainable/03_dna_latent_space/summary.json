@@ -1,0 +1,17 @@
+{
+  "n_samples": 958,
+  "n_thrombin": 83,
+  "top1_target": "Reverse Transcriptase of Type 1 Human Immunodeficiency Virus (HIV-1 RT)",
+  "top2_target": "Hepatoma HepG2 cells, Human",
+  "n_top1": 101,
+  "n_top2": 27,
+  "n_background": 747,
+  "tsne_kl_div": -0.1931,
+  "tsne_perplexity": 30,
+  "embedding_dim": 80,
+  "figures": [
+    "dna_tsne3d_main.png       \u2014 single best-angle (paper / PPT)",
+    "dna_tsne3d_multiview.png  \u2014 2x2 four viewing angles",
+    "dna_tsne3d_kd.png         \u2014 Thrombin Kd gradient"
+  ]
+}

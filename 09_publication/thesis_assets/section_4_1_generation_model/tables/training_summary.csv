@@ -1,0 +1,6 @@
+stage,stage_zh,checkpoint,epochs,best_epoch,best_val_loss,final_train_loss,final_val_loss,primary_metrics
+DNA/aptamer LM pretraining,序列語言模型預訓練,checkpoints\generator_lm_official_v3,120,119,1.4292263064450224,1.3608563298527,1.429690651003289,"PPL=4.1755, validity=1.0000, unique frac.=1.0000"
+Protein-conditioned generator,蛋白條件式生成器微調,checkpoints\generator_conditional_official_v3,73,72,1.06571560104688,0.35956568874063943,1.0669984221458435,"PPL=2.9884, compatibility=2.7086, specificity=2.5841, validity=1.0000"
+Diffusion generator,Diffusion 生成器訓練,checkpoints\generator_diffusion_official_v1,36,18,0.5903510689735413,0.6395529383253828,0.7918590188026429,"token acc.=0.7297, compatibility=3.2440, validity=1.0000"
+DPO preference refinement,DPO 偏好式微調,checkpoints\generator_dpo_official_v4,6,1,0.9034952547428382,1.8933700173729509,0.9441769662564689,"loss=0.9035, validity=1.0000"
+Scorer finetuning,Scorer/判別器微調,checkpoints\finetune_all_official_v6,57,44,1.7340610797946443,1.6451806616452005,1.7435521243554022,"pair acc.=0.8333, Kd r=0.4742, Kd MAE=0.4773"

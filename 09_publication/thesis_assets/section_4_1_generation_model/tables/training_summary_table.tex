@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{生成模型與 scorer 訓練結果摘要。Best epoch 依 validation loss 最小值選取；主要品質指標則直接讀取各 checkpoint 的 \texttt{best\_metrics.json}。}
+\label{tab:generation_training_summary}
+\small
+\begin{tabular}{p{0.24\linewidth}rrrrp{0.27\linewidth}}
+\hline
+訓練階段 & Epochs & Best epoch & Best val. loss & Final val. loss & 主要品質指標 \\
+\hline
+序列語言模型預訓練 & 120 & 119 & 1.4292 & 1.4297 & PPL=4.1755, validity=1.0000, unique frac.=1.0000 \\
+蛋白條件式生成器微調 & 73 & 72 & 1.0657 & 1.0670 & PPL=2.9884, compatibility=2.7086, specificity=2.5841, validity=1.0000 \\
+Diffusion 生成器訓練 & 36 & 18 & 0.5904 & 0.7919 & token acc.=0.7297, compatibility=3.2440, validity=1.0000 \\
+DPO 偏好式微調 & 6 & 1 & 0.9035 & 0.9442 & loss=0.9035, validity=1.0000 \\
+Scorer/判別器微調 & 57 & 44 & 1.7341 & 1.7436 & pair acc.=0.8333, Kd r=0.4742, Kd MAE=0.4773 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+{
+  "n_conditioned_sequences": 64,
+  "n_null_sequences": 64,
+  "target_length": 30,
+  "mean_conditioned_length": 32.765625,
+  "mean_null_length": 28.171875,
+  "mean_conditioned_gc": 0.5851871567281741,
+  "mean_null_gc": 0.5273997624629376,
+  "mean_position_kl_conditioned_vs_null": 2.4285337745705973,
+  "max_position_kl": 13.81545629613859,
+  "max_kl_position_1based": 38,
+  "mean_conditioned_compatibility": 3.73681193520315,
+  "mean_null_compatibility": -1.0875369375571609,
+  "interpretation": "A larger KL/token-shift signal means the protein-site embedding changes token probabilities beyond the DNA prior. Near-zero KL and similar base frequencies indicate the generator is behaving mostly like a site-independent DNA language model.",
+  "graph_path": "C:\\Users\\User\\Desktop\\mLab\\code\\project\\data\\finetune\\finetune_feature_dataset_per_site\\graphs\\LIT__P00734_1_DNA_COMPLEX__S1.pt",
+  "conditioned_distinct_1": 0.002384358607534573,
+  "conditioned_distinct_2": 0.01131333005410723,
+  "null_distinct_1": 0.0022185246810870773,
+  "null_distinct_2": 0.009200690051753882
+}

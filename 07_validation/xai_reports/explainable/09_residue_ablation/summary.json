@@ -1,0 +1,13 @@
+{
+  "sequence": "GGTTGGTGTGGTTGG",
+  "n_residues": 35,
+  "n_positions": 15,
+  "max_abs_probability_drop": 0.025793910026550293,
+  "strongest_residue_label": "R2",
+  "strongest_position_1based": 12,
+  "strongest_observed_base": "T",
+  "mean_abs_probability_drop": 0.0021054231552850634,
+  "interpretation": "A positive probability_drop means masking that residue reduced the probability of the observed DNA base. Large absolute drops identify residue-position pairs where the generated token is most sensitive to the protein-site representation.",
+  "graph_path": "C:\\Users\\User\\Desktop\\mLab\\code\\project\\data\\finetune\\finetune_feature_dataset_per_site\\graphs\\LIT__P00734_1_DNA_COMPLEX__S1.pt",
+  "target_length": 15
+}

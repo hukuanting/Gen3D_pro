@@ -1,0 +1,19 @@
+{
+  "device":"cuda",
+  "n_cases":7,
+  "n_predictions":14,
+  "thrombin_site":{
+    "target_name":"Thrombin (Sigma), Human",
+    "sample_id":"LIT__P00734_1_DNA_COMPLEX__S1",
+    "graph_path":"C:\\Users\\User\\Desktop\\mLab\\code\\project\\data\\finetune\\finetune_feature_dataset_per_site\\graphs\\LIT__P00734_1_DNA_COMPLEX__S1.pt"
+  },
+  "unrelated_site":{
+    "target_name":"Abrin toxin, Abrus precatorius (A.precatorius)",
+    "sample_id":"LIT__P11140_101_DNA_COMPLEX__S2",
+    "graph_path":"C:\\Users\\User\\Desktop\\mLab\\code\\project\\data\\finetune\\finetune_feature_dataset_per_site\\graphs\\LIT__P11140_101_DNA_COMPLEX__S2.pt"
+  },
+  "outputs":[
+    "golden_case_inference_results.csv",
+    "golden_case_score_plot.png"
+  ]
+}

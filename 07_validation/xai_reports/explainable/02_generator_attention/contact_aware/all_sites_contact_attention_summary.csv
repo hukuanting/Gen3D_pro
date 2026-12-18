@@ -1,0 +1,3 @@
+site_id,site_index,n_site_nodes,n_contact_nodes,contact_mean,non_contact_mean,enrichment_ratio,mannwhitney_greater_p_value,permutation_p_value
+D_S1,0,85,28,0.01093046,0.01217451,0.89781524,0.66132712,0.86631337
+D_S2,1,13,2,0.07446267,0.07737041,0.96241786,0.61538462,0.59504050

@@ -1,0 +1,39 @@
+{
+  "metrics": {
+    "site_emb": {
+      "knn_neighbors": 15,
+      "knn_pearson": 0.4834101697156471,
+      "knn_spearman": 0.4649325743170146,
+      "knn_mae_log10_kd": 0.7420431976935432,
+      "target_silhouette": 0.19642743468284607
+    },
+    "dna_emb": {
+      "knn_neighbors": 15,
+      "knn_pearson": 0.8598443913532626,
+      "knn_spearman": 0.8049453978977936,
+      "knn_mae_log10_kd": 0.2568252837607204,
+      "target_silhouette": 0.26857274770736694
+    },
+    "joint_emb": {
+      "knn_neighbors": 15,
+      "knn_pearson": 0.536600371146013,
+      "knn_spearman": 0.5060951914044869,
+      "knn_mae_log10_kd": 0.7140973518150675,
+      "target_silhouette": 0.21966730058193207
+    }
+  },
+  "pca_variance": {
+    "site_emb": [
+      0.1304151713848114,
+      0.11861157417297363
+    ],
+    "dna_emb": [
+      0.27822616696357727,
+      0.16828709840774536
+    ],
+    "joint_emb": [
+      0.11482801288366318,
+      0.09219177067279816
+    ]
+  }
+}

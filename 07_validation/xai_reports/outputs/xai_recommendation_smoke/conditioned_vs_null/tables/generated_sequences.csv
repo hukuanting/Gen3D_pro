@@ -1,0 +1,3 @@
+group,replicate,sequence,length,gc_fraction,compatibility_score,kd_proxy
+conditioned,1,GGTT,4,0.5,1.7583330869674683,-0.26559215784072876
+null,1,GCTG,4,0.75,3.7092525959014893,-0.054008789360523224

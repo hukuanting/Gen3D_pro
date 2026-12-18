@@ -1,0 +1,10 @@
+{
+  "n_sequences": 5,
+  "n_positions": 150,
+  "n_residues": 19,
+  "mean_attention_entropy": 0.9945146918289498,
+  "most_focused_position": 2,
+  "most_focused_base": "T",
+  "strongest_base_type_signal": "G",
+  "interpretation": "This artifact-level analysis explains token generation by grouping cross-attention by DNA position and base type."
+}

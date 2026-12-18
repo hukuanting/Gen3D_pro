@@ -1,0 +1,9 @@
+case_id,role,control_group,applicable_papers,cif_file,protein_chains,dna_chains,protein_residue_count,dna_nt,contacts_5A,contacts_per_nt,potential_hbonds_3p5A,salt_bridges_4A,buried_sasa_A2,interface_area_A2,buried_sasa_per_nt_A2,min_interface_distance_A
+paper_1,candidate,HD1,paper_1,paper\paper_1\fold_paper_1_model_0.cif,"A,B",O,295,39,28,0.718,5,6,1196.53,598.26,30.68,1.222
+paper_2,candidate,HD1,paper_2,paper\paper_2\fold_paper_2_model_0.cif,"A,B",O,295,38,33,0.868,10,6,1343.44,671.72,35.35,1.963
+paper_3,candidate,HD1,paper_3,paper\paper_3\fold_paper_3_model_0.cif,"A,B",O,295,40,30,0.75,21,11,1344.5,672.25,33.61,0.923
+HD1_control,control,HD1,paper_1;paper_2;paper_3,paper\hd1_ans.cif,"H,L",A,279,15,27,1.8,17,0,1217.13,608.56,81.14,2.683
+paper_4,candidate,HD22,paper_4,paper\paper_4\fold_paper_4_model_0.cif,"A,B",O,295,35,41,1.171,30,13,1939.33,969.67,55.41,1.176
+paper_5,candidate,HD22,paper_5,paper\paper_5\fold_paper_5_model_0.cif,"A,B",O,295,39,53,1.359,15,5,1993.64,996.82,51.12,1.07
+paper_6,candidate,HD22,paper_6,paper\paper_6\fold_paper_6_model_0.cif,"A,B",O,295,34,24,0.706,6,6,958.37,479.19,28.19,1.491
+HD22_control,control,HD22,paper_4;paper_5;paper_6,paper\hd22_ans.cif,"H,L",D,277,27,59,2.185,15,10,2188.29,1094.14,81.05,2.838

@@ -1,0 +1,112 @@
+[
+  {
+    "filename": "figures/latent_space_clusters.png",
+    "title": "Embedding / Latent Space Analysis",
+    "caption": "DNA encoder latent coordinates were clustered into 6 groups (silhouette=0.295). Points are aptamer-site samples; color shows cluster or log10(Kd).",
+    "result_interpretation": "Structured regions in latent space indicate that the DNA encoder does not treat all sequences as exchangeable.",
+    "biological_insight": "Clusters with different Kd or GC/G-rich profiles suggest that sequence families and affinity-related patterns are represented in the learned space.",
+    "ai_interpretation": "K-means on saved t-SNE coordinates is a diagnostic, not a training objective. It tests whether embedding geometry preserves biologically meaningful neighborhoods.",
+    "hypothesis": "If the model learned aptamer biology, nearby DNA embeddings should share target or affinity properties more often than random points.",
+    "observation_summary": "Saved cluster summary to latent_cluster_summary.csv; silhouette=0.295."
+  },
+  {
+    "filename": "figures/kd_calibration_reliability.png",
+    "title": "Kd Prediction Behavior and Reliability",
+    "caption": "Raw Kd model scores were linearly calibrated to experimental log10(Kd) and compared with binned experimental affinity. Pearson=0.551; Spearman=0.563.",
+    "result_interpretation": "The model contains a measurable affinity signal when predictions are compared with experimental Kd values.",
+    "biological_insight": "A monotonic relationship to Kd supports the claim that the model is learning binding-strength patterns, not only binary compatibility.",
+    "ai_interpretation": "Calibration separates ranking ability from absolute assay-scale prediction. Binned reliability highlights where the model is over- or under-confident.",
+    "hypothesis": "If Kd supervision is useful, stronger model predictions should be ordered consistently with lower or higher experimental log10(Kd), depending on score convention.",
+    "observation_summary": "Reliability bins and calibrated predictions were saved as CSV tables for audit."
+  },
+  {
+    "filename": "figures/embedding_uncertainty_proxy.png",
+    "title": "Model Reliability / Uncertainty Proxy",
+    "caption": "Local Kd dispersion in joint_emb embedding neighborhoods was compared with absolute prediction residuals (Spearman=0.309).",
+    "result_interpretation": "Large local dispersion marks regions where nearby learned representations disagree in experimental affinity.",
+    "biological_insight": "High dispersion can indicate assay heterogeneity, mixed sequence families, or protein-site contexts where binding rules are not consistent.",
+    "ai_interpretation": "This is an empirical uncertainty proxy, not a Bayesian posterior. It is useful for flagging low-confidence predictions before wet-lab prioritization.",
+    "hypothesis": "If embedding neighborhoods encode reliable affinity biology, uncertain neighborhoods should show larger model residuals.",
+    "observation_summary": "Use this figure to discuss reliability limits and prioritize future ensemble or MC-dropout uncertainty."
+  },
+  {
+    "filename": "figures/embedding_modality_comparison.png",
+    "title": "Embedding Modality Comparison",
+    "caption": "Site, DNA, and joint embeddings were reduced with PCA and colored by experimental log10(Kd). KNN affinity consistency was computed in each modality.",
+    "result_interpretation": "A modality with high KNN affinity consistency preserves Kd-related neighborhoods in the learned representation.",
+    "biological_insight": "DNA and joint latent organization can reveal sequence-family affinity patterns, while site embeddings test whether protein surface context carries Kd information.",
+    "ai_interpretation": "This analysis checks intermediate representations rather than final predictions, supporting the claim that affinity signal exists inside the model.",
+    "hypothesis": "If the model has learned protein-aptamer interaction structure, neighboring embeddings should have similar Kd values.",
+    "observation_summary": "Best modality by KNN Spearman: joint_emb. Metrics saved to embedding_modality_metrics.csv."
+  },
+  {
+    "filename": "figures/feature_attribution_grouped.png",
+    "title": "Feature Attribution: SHAP / Expected Gradients Summary",
+    "caption": "Saved scorer attributions were summarized by individual LOCK features and by biological feature groups.",
+    "result_interpretation": "The model score is influenced by interpretable protein-site chemistry and geometry features.",
+    "biological_insight": "Charge, accessibility, arginine identity, flexibility, and pocket geometry are plausible determinants of protein-DNA and aptamer interaction.",
+    "ai_interpretation": "SHAP/expected gradients estimate how changing input features would move the compatibility logit around the sampled data manifold.",
+    "hypothesis": "If the scorer is not a black box shortcut, the important features should map to known binding-surface properties.",
+    "observation_summary": "Feature and group-level attribution tables were saved for reproducible reporting."
+  },
+  {
+    "filename": "figures/attention_contact_enrichment.png",
+    "title": "Attention / Interaction Visualization",
+    "caption": "Generator cross-attention assigned to known contact residues was compared with non-contact residues for each site.",
+    "result_interpretation": "Contact enrichment tests whether attention behaves like a contact detector or a broader conditioning mechanism.",
+    "biological_insight": "Lack of enrichment means attention should not be overclaimed as direct residue-contact evidence in this sample.",
+    "ai_interpretation": "Attention weights show information routing inside the generator, but they are not causal attributions without perturbation validation.",
+    "hypothesis": "If cross-attention directly targets binding contacts, contact residues should receive higher attention than non-contact residues.",
+    "observation_summary": "Contact-aware summary was plotted from all_sites_contact_attention_summary.csv."
+  },
+  {
+    "filename": "figures/attention_entropy_by_position.png",
+    "title": "Attention Specificity Along Generated Aptamer",
+    "caption": "Cross-attention entropy was computed per generated DNA position. Lower entropy means attention is concentrated on fewer protein residues.",
+    "result_interpretation": "Entropy reveals whether generation uses focused residue signals or diffuse site-level conditioning.",
+    "biological_insight": "Different DNA positions may rely on different protein surface contexts, consistent with position-specific interaction constraints.",
+    "ai_interpretation": "This is a distributional diagnostic of attention sharpness, complementary to heatmaps and residue-importance bars.",
+    "hypothesis": "If the generator learns structured protein conditioning, attention specificity should vary across sequence positions rather than remain uniform.",
+    "observation_summary": "Per-position entropy values were saved for downstream statistics."
+  },
+  {
+    "filename": "figures/biological_property_correlation.png",
+    "title": "Biological Property Correlation",
+    "caption": "Interpretable protein-site properties were correlated with model output and experimental Kd.",
+    "result_interpretation": "Moderate but nonzero correlations show that the model output is linked to residue chemistry and geometry.",
+    "biological_insight": "Charge, SASA, aromaticity, pocketness, and local density are meaningful surface properties for nucleic-acid binding.",
+    "ai_interpretation": "Correlation is not causal attribution, but it checks whether learned predictions move with independently interpretable features.",
+    "hypothesis": "If the model learned protein-site biology, its scores should vary with binding-relevant residue and surface properties.",
+    "observation_summary": "Correlation table includes Pearson, Spearman, sample count, and absolute Spearman ranking."
+  },
+  {
+    "filename": "figures/protein_site_property_clusters.png",
+    "title": "Clustering / Affinity Pattern Analysis",
+    "caption": "Protein sites were clustered by interpretable LOCK-derived chemistry and geometry summaries.",
+    "result_interpretation": "Property clusters reveal whether sites group into recurring binding-surface phenotypes.",
+    "biological_insight": "Different clusters can correspond to exposed charged patches, pocket-like surfaces, or flexible/disordered regions with different affinity behavior.",
+    "ai_interpretation": "This analysis tests whether model outputs are organized by human-readable site phenotypes, not only opaque embeddings.",
+    "hypothesis": "If affinity behavior depends on site biophysics, property clusters should show different Kd or model-score distributions.",
+    "observation_summary": "Cluster-level means were saved for direct comparison across surface phenotypes."
+  },
+  {
+    "filename": "figures/sequence_property_affinity_correlation.png",
+    "title": "Biological Property Correlation: Aptamer Sequence",
+    "caption": "Simple DNA sequence properties were correlated with experimental Kd and model scores.",
+    "result_interpretation": "This detects whether affinity behavior is partly explained by sequence composition such as GC fraction or G-richness.",
+    "biological_insight": "G-rich or GC-rich patterns may be biologically meaningful for some aptamers, but can also become shortcut risks if overgeneralized.",
+    "ai_interpretation": "Sequence-property correlation is a bias and mechanism check; it should be interpreted with target-aware controls.",
+    "hypothesis": "If the model captures aptamer sequence biology, known composition features should show some relationship to affinity without fully explaining the prediction.",
+    "observation_summary": "Use this figure to discuss motif bias, G-rich thrombin behavior, and the need for shuffled-sequence controls."
+  },
+  {
+    "filename": "figures/e2e_behavior_controls.png",
+    "title": "Model Behavior Controls",
+    "caption": "Known positives, shuffled sequences, motif-destroyed controls, and unrelated controls were compared across sites.",
+    "result_interpretation": "Behavior controls test whether predictions change in expected directions under biologically meaningful perturbations.",
+    "biological_insight": "A useful aptamer model should reward known binders and penalize motif destruction or unrelated controls, while exposing false-positive risks.",
+    "ai_interpretation": "This is an end-to-end sanity check of the full scorer behavior rather than a local attribution method.",
+    "hypothesis": "If the model learned interaction-relevant sequence patterns, positive controls should separate from destructive or unrelated controls.",
+    "observation_summary": "The score matrix was saved for direct inspection of target/site-specific behavior."
+  }
+]

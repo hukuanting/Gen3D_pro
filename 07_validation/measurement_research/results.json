@@ -1,0 +1,935 @@
+{
+  "analysis_version": "1.0",
+  "bibliography": {
+    "comparable_rows": 1448,
+    "conflict_pmids": 9,
+    "conflicts_by_pmid": {
+      "10786843": 2,
+      "11478897": 2,
+      "11884639": 3,
+      "17929944": 1,
+      "21203916": 2,
+      "26678795": 5,
+      "32222697": 6,
+      "8523524": 2,
+      "9310370": 1
+    },
+    "pmids": 502,
+    "pmids_with_doi": 487,
+    "retrieved_utc": "2026-12-12T14:53:48+00:00",
+    "rows": {
+      "agrees": 1424,
+      "conflicts": 24,
+      "no_explicit_pmid": 5,
+      "no_local_doi": 41,
+      "no_pubmed_doi": 1
+    },
+    "thrombin_doi_agreements": 34
+  },
+  "deterministic": true,
+  "input_hashes": {
+    "bibliography.py": "a4ca8311f6033ec08b963e167a9773fff6734af2c95b3cfe268040d1b6dc0cd5",
+    "discrepancies.json": "42c897f6093179f11be065188c2b897bdb007ae124a508318084a23b88aceb60",
+    "forms.py": "4810e0454435c3f060c335f251eac2b15474b85bfb4e15469253acf0cff1a3da",
+    "inventory.py": "fb83cac64a13914c1ce17ca3e8392c87f6049d6fa2b9cfc241f45f03cd0ef369",
+    "primary.json": "ac8bc70acfbc6ec0cc4de3ee43f2a5b52fd5df878a1381e598263d89fb4bc5e1",
+    "public_dois.json": "e60bca89ded371c305de3fe3aeae61915f9a4888daa935d6b92b84f6484648fd",
+    "published.py": "a33dd66128a3e1b1c8f606cd27c021ff39394f5fbde705e8d04ef75c28f9f7ef",
+    "study.py": "948d3ab3361d5b6b4209304ef82d6ce1c161a2ea7b19de096ef8bc9bb2ed75f0"
+  },
+  "inputs": {
+    "UTexas_aptamer_database_with_uniprot_final_updated.xlsx": {
+      "columns": 7,
+      "role": "cross_reference_no_affinity_column",
+      "rows": 452,
+      "sha256": "55d1816e93ee22bdc7211dc61f5323651521134d83a45e0ebc35962f3fe2f25a"
+    },
+    "aptadb_aptamer.csv": {
+      "columns": 13,
+      "encoding": "cp1252",
+      "narrative": {
+        "columns": {
+          "Applications": {
+            "both_markers": 2,
+            "distinct_texts": 2
+          },
+          "Aptamer description": {
+            "both_markers": 0,
+            "distinct_texts": 0
+          },
+          "Assay": {
+            "both_markers": 36,
+            "distinct_texts": 25
+          },
+          "Function": {
+            "both_markers": 0,
+            "distinct_texts": 0
+          }
+        },
+        "rows_with_both_markers": 38
+      },
+      "role": "no_dedicated_kd_column",
+      "rows": 1293,
+      "sha256": "9d3ab029d1de4408d2406051a68bc0e6da347ee1be1838aee9c938ca3f3fb464"
+    },
+    "aptadb_interaction.csv": {
+      "columns": 8,
+      "encoding": "cp1252",
+      "role": "no_dedicated_kd_column",
+      "rows": 1350,
+      "sha256": "6dbd97f20fa6f98d359d697713c43032d5a6a3c1a400d80ef28a150d676dff86"
+    },
+    "aptagen_with_uniprot_and_pdb.csv": {
+      "columns": 7,
+      "encoding": "utf-8-sig",
+      "numeric": 183,
+      "reported_nm": {
+        "maximum": 128000.0,
+        "median": 19.0,
+        "minimum": 0.00703
+      },
+      "role": "single_field",
+      "rows": 267,
+      "sha256": "d927bf8807818dad223686c17abe72942e9399d375a2e64de08acffe49978b85",
+      "thrombin_label": 13,
+      "thrombin_numeric": 11,
+      "units": {
+        "nM": 162,
+        "pM": 8,
+        "uM": 13
+      }
+    },
+    "aptamerbase_aptamers.csv": {
+      "columns": 14,
+      "encoding": "utf-8-sig",
+      "role": "no_dedicated_kd_column",
+      "rows": 2128,
+      "sha256": "40b329551b225a29ee2c656cf6b59b98ff686a981968b856685cdc7c222a784c"
+    },
+    "aptamerbase_experiments.csv": {
+      "columns": 17,
+      "encoding": "utf-8-sig",
+      "outcome": {
+        "empty": 275,
+        "url": 15784
+      },
+      "role": "no_dedicated_kd_column",
+      "rows": 16059,
+      "sha256": "2f6bd5dbfa9736e4066000e24af72a8d7823e6b82886ac25186459942f334853"
+    },
+    "utexas_aptamers.csv": {
+      "columns": 28,
+      "encoding": "utf-8-sig",
+      "role": "paired_fields",
+      "rows": 1495,
+      "sha256": "2545d2582fadc174c8382cc426108c69036eb48a6fcec22c470df0c0e4979f9b"
+    }
+  },
+  "published": {
+    "cell_rna": {
+      "cells": {
+        "not_detected": 17,
+        "not_determined": 2,
+        "quantified": 13
+      },
+      "matched_centres": 12,
+      "matched_plus_minus": 11,
+      "matched_readout_control_target_ratios": [
+        2.874487
+      ],
+      "primary_doi_conflicts": 6,
+      "quantified_controls_on_positive_rows": 1,
+      "target_pairs": {
+        "absolute_ratio": {
+          "maximum": 1.519511,
+          "median": 1.277758,
+          "minimum": 1.015886
+        },
+        "at_least_10x": 0,
+        "at_least_2x": 0,
+        "first_larger": 1,
+        "n": 6,
+        "second_larger": 5,
+        "ties": 0
+      },
+      "target_positive_control_slots": 12,
+      "target_positive_with_quantified_control": 1,
+      "target_undetected_both": 2,
+      "undetected_controls_on_positive_rows": 11
+    },
+    "mixed_species": {
+      "paired_estimates": 2,
+      "publication": "11735341",
+      "within_pair_ratio": 33.73494
+    },
+    "nanobody": {
+      "other_complex_rows": 2,
+      "other_protein_rows": 1,
+      "pairs": {
+        "absolute_ratio": {
+          "maximum": 22.403101,
+          "median": 5.407609,
+          "minimum": 2.233577
+        },
+        "at_least_10x": 1,
+        "at_least_2x": 3,
+        "first_larger": 1,
+        "n": 3,
+        "second_larger": 2,
+        "ties": 0
+      },
+      "total_table_rows": 9
+    },
+    "thrombin_crystal": {
+      "complexes": 2,
+      "papers": 1,
+      "r_free_minus_r_work": [
+        0.053,
+        0.06
+      ],
+      "resolution_angstrom": [
+        2.95,
+        3.58
+      ]
+    },
+    "thrombin_readout": {
+      "central_estimates": 18,
+      "paired": {
+        "absolute_ratio": {
+          "maximum": 1.355311,
+          "median": 1.235113,
+          "minimum": 1.114914
+        },
+        "at_least_10x": 0,
+        "at_least_2x": 0,
+        "first_larger": 1,
+        "n": 2,
+        "second_larger": 1,
+        "ties": 0
+      },
+      "table_2_within_material_max_min": [
+        1.613115,
+        2.185654
+      ],
+      "table_4": {
+        "absolute_ratio": {
+          "maximum": 1.246875,
+          "median": 1.24234,
+          "minimum": 1.237805
+        },
+        "at_least_10x": 0,
+        "at_least_2x": 0,
+        "first_larger": 2,
+        "n": 2,
+        "second_larger": 0,
+        "ties": 0
+      }
+    },
+    "thrombin_rna": {
+      "censored_related_controls": 6,
+      "control_ratio_strict_lower_bound": 1000.0,
+      "precursor_over_target_ratio": 10.0
+    }
+  },
+  "seed": null,
+  "thrombin": {
+    "all_rows": 34,
+    "forms": {
+      "interval": 2,
+      "no_estimate": 3,
+      "other_endpoint": 3,
+      "single": 25,
+      "two_contexts_or_components": 1
+    },
+    "human_only": {
+      "all_rows": 30,
+      "forms": {
+        "interval": 2,
+        "no_estimate": 3,
+        "other_endpoint": 3,
+        "single": 22
+      },
+      "matched_central_estimates": 8,
+      "numeric": 24,
+      "papers": 7,
+      "papers_with_matched_centres": 3,
+      "single": 22,
+      "unresolved_centres": 14
+    },
+    "papers": [
+      {
+        "forms": {
+          "interval": 2
+        },
+        "human_only": 2,
+        "matched_central_estimates": 0,
+        "numeric": 2,
+        "pmid": "1741036",
+        "rows": 2
+      },
+      {
+        "forms": {
+          "single": 4
+        },
+        "human_only": 4,
+        "matched_central_estimates": 4,
+        "numeric": 4,
+        "pmid": "7518917",
+        "rows": 4
+      },
+      {
+        "forms": {
+          "single": 3
+        },
+        "human_only": 3,
+        "matched_central_estimates": 3,
+        "numeric": 3,
+        "pmid": "7519769",
+        "rows": 3
+      },
+      {
+        "forms": {
+          "other_endpoint": 3
+        },
+        "human_only": 3,
+        "matched_central_estimates": 0,
+        "numeric": 0,
+        "pmid": "8179629",
+        "rows": 3
+      },
+      {
+        "forms": {
+          "no_estimate": 2,
+          "single": 10
+        },
+        "human_only": 12,
+        "matched_central_estimates": 0,
+        "numeric": 10,
+        "pmid": "9368651",
+        "rows": 12
+      },
+      {
+        "forms": {
+          "two_contexts_or_components": 1
+        },
+        "human_only": 0,
+        "matched_central_estimates": 0,
+        "numeric": 1,
+        "pmid": "11735341",
+        "rows": 1
+      },
+      {
+        "forms": {
+          "single": 2
+        },
+        "human_only": 0,
+        "matched_central_estimates": 2,
+        "numeric": 2,
+        "pmid": "12557236",
+        "rows": 2
+      },
+      {
+        "forms": {
+          "no_estimate": 1,
+          "single": 1
+        },
+        "human_only": 2,
+        "matched_central_estimates": 1,
+        "numeric": 1,
+        "pmid": "15914669",
+        "rows": 2
+      },
+      {
+        "forms": {
+          "single": 5
+        },
+        "human_only": 4,
+        "matched_central_estimates": 0,
+        "numeric": 5,
+        "pmid": "23374873",
+        "rows": 5
+      }
+    ],
+    "species": {
+      "bovine": 2,
+      "human": 30,
+      "mixed": 1,
+      "rat": 1
+    }
+  },
+  "utexas": {
+    "bounds": {
+      "column_equals_limit": 5,
+      "rows": 5
+    },
+    "by_conversion": {
+      "unit_factor_1": {
+        "at_least_1000x": 0,
+        "at_least_10x": 3,
+        "at_least_2x": 3,
+        "equal": 784,
+        "maximum_factor": 28.719127,
+        "n": 801,
+        "unequal": 17,
+        "within_1pct_multiplicative": 791,
+        "within_5pct_multiplicative": 796
+      },
+      "unit_factor_not_1": {
+        "at_least_1000x": 25,
+        "at_least_10x": 29,
+        "at_least_2x": 29,
+        "equal": 134,
+        "maximum_factor": 10000.0,
+        "n": 164,
+        "unequal": 30,
+        "within_1pct_multiplicative": 135,
+        "within_5pct_multiplicative": 135
+      }
+    },
+    "by_unit": {
+      "M": {
+        "at_least_1000x": 1,
+        "at_least_10x": 2,
+        "at_least_2x": 2,
+        "equal": 19,
+        "maximum_factor": 10000.0,
+        "n": 21,
+        "unequal": 2,
+        "within_1pct_multiplicative": 19,
+        "within_5pct_multiplicative": 19
+      },
+      "mM": {
+        "at_least_1000x": 0,
+        "at_least_10x": 0,
+        "at_least_2x": 0,
+        "equal": 4,
+        "maximum_factor": 1.0,
+        "n": 4,
+        "unequal": 0,
+        "within_1pct_multiplicative": 4,
+        "within_5pct_multiplicative": 4
+      },
+      "nM": {
+        "at_least_1000x": 0,
+        "at_least_10x": 3,
+        "at_least_2x": 3,
+        "equal": 782,
+        "maximum_factor": 28.719127,
+        "n": 799,
+        "unequal": 17,
+        "within_1pct_multiplicative": 789,
+        "within_5pct_multiplicative": 794
+      },
+      "nmol/l": {
+        "at_least_1000x": 0,
+        "at_least_10x": 0,
+        "at_least_2x": 0,
+        "equal": 2,
+        "maximum_factor": 1.0,
+        "n": 2,
+        "unequal": 0,
+        "within_1pct_multiplicative": 2,
+        "within_5pct_multiplicative": 2
+      },
+      "nmol/mL": {
+        "at_least_1000x": 7,
+        "at_least_10x": 7,
+        "at_least_2x": 7,
+        "equal": 0,
+        "maximum_factor": 1000.0,
+        "n": 7,
+        "unequal": 7,
+        "within_1pct_multiplicative": 0,
+        "within_5pct_multiplicative": 0
+      },
+      "pM": {
+        "at_least_1000x": 3,
+        "at_least_10x": 4,
+        "at_least_2x": 4,
+        "equal": 28,
+        "maximum_factor": 1000.0,
+        "n": 33,
+        "unequal": 5,
+        "within_1pct_multiplicative": 29,
+        "within_5pct_multiplicative": 29
+      },
+      "uM": {
+        "at_least_1000x": 14,
+        "at_least_10x": 15,
+        "at_least_2x": 15,
+        "equal": 83,
+        "maximum_factor": 1000.0,
+        "n": 98,
+        "unequal": 15,
+        "within_1pct_multiplicative": 83,
+        "within_5pct_multiplicative": 83
+      },
+      "umol/L": {
+        "at_least_1000x": 0,
+        "at_least_10x": 1,
+        "at_least_2x": 1,
+        "equal": 0,
+        "maximum_factor": 10.0,
+        "n": 1,
+        "unequal": 1,
+        "within_1pct_multiplicative": 0,
+        "within_5pct_multiplicative": 0
+      }
+    },
+    "discrepancy_papers": {
+      "outcomes": {
+        "neither_in_paper_set": 1,
+        "no_conclusion": 19,
+        "not_unique": 1,
+        "numeric_in_range_only": 7,
+        "order_only": 2,
+        "text_centre": 15,
+        "unresolved": 2
+      },
+      "publications": 35,
+      "review": [
+        {
+          "evidence": {
+            "neither_in_paper_set": 1,
+            "text_centre": 4
+          },
+          "pmid": "10908352",
+          "rows": 5
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "11101810",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "11128644",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "11132628",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "order_only": 1
+          },
+          "pmid": "11677128",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "15910755",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "16083878",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "19151784",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "19246617",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "order_only": 1
+          },
+          "pmid": "19450981",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "21839787",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "23842900",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1,
+            "unresolved": 2
+          },
+          "pmid": "24129312",
+          "rows": 3
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "25340286",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "25436184",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "26497223",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "27613616",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "28358012",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "28501211",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "28522308",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "28787470",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "28818557",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "29101327",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "29120623",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "numeric_in_range_only": 7
+          },
+          "pmid": "29132030",
+          "rows": 7
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "29858057",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "30396019",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "30513671",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "31141341",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "not_unique": 1
+          },
+          "pmid": "7508262",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "8604334",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "8951376",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "9035109",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "text_centre": 1
+          },
+          "pmid": "9245404",
+          "rows": 1
+        },
+        {
+          "evidence": {
+            "no_conclusion": 1
+          },
+          "pmid": "9383430",
+          "rows": 1
+        }
+      ],
+      "rows": 47
+    },
+    "forms": {
+      "ambiguous_notation": 4,
+      "biphasic_single_component": 6,
+      "dimension_incompatible": 7,
+      "interval": 29,
+      "labelled_ka": 1,
+      "lower_bound": 3,
+      "missing_unit": 70,
+      "mixed_computational_experimental": 1,
+      "no_estimate": 286,
+      "other_endpoint": 46,
+      "pooled_values": 11,
+      "qualitative": 8,
+      "single": 967,
+      "two_contexts_or_components": 40,
+      "two_methods": 8,
+      "two_methods_unit_absent": 6,
+      "upper_bound": 2
+    },
+    "intervals": {
+      "pmids": 11,
+      "policy": {
+        "arithmetic_midpoint": 15,
+        "geometric_midpoint": 2,
+        "lower_endpoint": 12
+      },
+      "rows": 29
+    },
+    "multiple": {
+      "first_position": {
+        "pooled_values": {
+          "first_larger": 0,
+          "first_matches": 11,
+          "n": 11,
+          "second_matches": 0,
+          "unique_numeric_pairs": 1
+        },
+        "two_contexts_or_components": {
+          "first_larger": 9,
+          "first_matches": 40,
+          "n": 40,
+          "second_matches": 0,
+          "unique_numeric_pairs": 40
+        },
+        "two_methods": {
+          "first_larger": 1,
+          "first_matches": 8,
+          "n": 8,
+          "second_matches": 0,
+          "unique_numeric_pairs": 8
+        },
+        "two_methods_unit_absent": {
+          "first_larger": 1,
+          "first_matches": 6,
+          "n": 6,
+          "second_matches": 0,
+          "unique_numeric_pairs": 6
+        }
+      },
+      "method_first_is_smaller_in_every_row": 4,
+      "method_median_by_publication_summary": {
+        "maximum": 48.181818,
+        "median": 5.873006,
+        "minimum": 1.434286
+      },
+      "method_publications": 5,
+      "nonpool_two_readings": {
+        "first_larger": 11,
+        "first_matches": 54,
+        "papers": 24,
+        "rows": 54
+      },
+      "two_methods_explicit_units": {
+        "absolute_ratio": {
+          "maximum": 48.181818,
+          "median": 3.782774,
+          "minimum": 1.434286
+        },
+        "at_least_10x": 2,
+        "at_least_2x": 7,
+        "first_larger": 1,
+        "n": 8,
+        "second_larger": 7,
+        "ties": 0
+      }
+    },
+    "numeric": 1112,
+    "numeric_forms": {
+      "ambiguous_notation": 3,
+      "biphasic_single_component": 6,
+      "dimension_incompatible": 3,
+      "interval": 29,
+      "labelled_ka": 1,
+      "lower_bound": 3,
+      "missing_unit": 34,
+      "mixed_computational_experimental": 1,
+      "pooled_values": 11,
+      "single": 965,
+      "two_contexts_or_components": 40,
+      "two_methods": 8,
+      "two_methods_unit_absent": 6,
+      "upper_bound": 2
+    },
+    "rows": 1495,
+    "sensitivity": {
+      "by_publication": {
+        "equal_pmid_weight_10x_fraction": 0.03768,
+        "max_rows_10x_from_one_paper": 7,
+        "min_and_max_fraction_after_dropping_any_one_pmid": [
+          0.026178,
+          0.03372
+        ],
+        "papers": 393,
+        "papers_any_1000x": 13,
+        "papers_any_10x": 20,
+        "rows_10x": 32,
+        "rows_with_pmid": 962,
+        "rows_without_pmid": 3,
+        "within_publication_10x": {
+          "equal_pmid_weight_rate_difference": 0.0,
+          "higher": 1,
+          "lower": 1,
+          "papers": 8,
+          "ties": 6,
+          "unit_factor_1": {
+            "at_least_1000x": 0,
+            "at_least_10x": 1,
+            "at_least_2x": 1,
+            "equal": 12,
+            "maximum_factor": 28.719127,
+            "n": 14,
+            "unequal": 2,
+            "within_1pct_multiplicative": 12,
+            "within_5pct_multiplicative": 13
+          },
+          "unit_factor_not_1": {
+            "at_least_1000x": 1,
+            "at_least_10x": 1,
+            "at_least_2x": 1,
+            "equal": 17,
+            "maximum_factor": 1000.0,
+            "n": 18,
+            "unequal": 1,
+            "within_1pct_multiplicative": 17,
+            "within_5pct_multiplicative": 17
+          }
+        }
+      },
+      "doi_agrees": {
+        "at_least_1000x": 25,
+        "at_least_10x": 32,
+        "at_least_2x": 32,
+        "equal": 885,
+        "maximum_factor": 10000.0,
+        "n": 932,
+        "unequal": 47,
+        "within_1pct_multiplicative": 893,
+        "within_5pct_multiplicative": 898
+      },
+      "without_approximation_sign": {
+        "at_least_1000x": 25,
+        "at_least_10x": 32,
+        "at_least_2x": 32,
+        "equal": 909,
+        "maximum_factor": 10000.0,
+        "n": 956,
+        "unequal": 47,
+        "within_1pct_multiplicative": 917,
+        "within_5pct_multiplicative": 922
+      },
+      "without_nmol_per_ml": {
+        "at_least_1000x": 18,
+        "at_least_10x": 25,
+        "at_least_2x": 25,
+        "equal": 918,
+        "maximum_factor": 10000.0,
+        "n": 958,
+        "unequal": 40,
+        "within_1pct_multiplicative": 926,
+        "within_5pct_multiplicative": 931
+      }
+    },
+    "single": {
+      "at_least_1000x": 25,
+      "at_least_10x": 32,
+      "at_least_2x": 32,
+      "equal": 918,
+      "maximum_factor": 10000.0,
+      "n": 965,
+      "unequal": 47,
+      "within_1pct_multiplicative": 926,
+      "within_5pct_multiplicative": 931
+    }
+  }
+}

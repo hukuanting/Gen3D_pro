@@ -1,0 +1,146 @@
+{
+  "archive_identity": {
+    "distinct_union": 1352,
+    "reference_matches": 0,
+    "tables": {
+      "final_screen": {
+        "ambiguous_rows_excluded": 0,
+        "distinct_unambiguous": 3,
+        "reference_matches": 0,
+        "rows": 3
+      },
+      "thesis": {
+        "ambiguous_rows_excluded": 0,
+        "distinct_unambiguous": 750,
+        "reference_matches": 0,
+        "rows": 750
+      },
+      "ui": {
+        "ambiguous_rows_excluded": 0,
+        "distinct_unambiguous": 469,
+        "reference_matches": 0,
+        "rows": 469
+      },
+      "ui_inference": {
+        "ambiguous_rows_excluded": 1,
+        "distinct_unambiguous": 130,
+        "reference_matches": 0,
+        "rows": 131
+      }
+    }
+  },
+  "archived_runs": {
+    "thesis": {
+      "candidate_mode": "generator_only",
+      "checkpoint_digest_recorded": false,
+      "ranking_mode": "unscored",
+      "top_subset_rows": 10
+    },
+    "ui": {
+      "candidate_mode": "generator_only",
+      "checkpoint_digest_recorded": false,
+      "ranking_mode": "unscored",
+      "top_subset_rows": 50
+    }
+  },
+  "background_control": {
+    "figure_sha256": "6704cdfdd16630e650715b57063b8d875d26769a533838b0e6321045d93c7c65",
+    "method": "Visual transcription of Figure 47, PDF page 87. Direction only. No raw traces.",
+    "panels_per_concentration": 6,
+    "thrombin_above_hsa_panel_counts_by_nm": {
+      "1": 5,
+      "10": 6,
+      "100": 6,
+      "5": 6,
+      "50": 6
+    }
+  },
+  "environment": {
+    "PyMuPDF": "1.27.2.2",
+    "python": "3.10.19"
+  },
+  "file_sha256": {
+    "06_inference/outputs/final_screening_results/FINAL_DRUG_CANDIDATES_REPORT.csv": "17bd70999fd28f239f8efad28fec1282f6f3d58586cc126d9f66683f32159e9f",
+    "06_inference/outputs/thesis_len1_40_workflow/design/ALL_SITES/ranked_candidates_all_sites.csv": "0a946a8e77f84adc746ab12272007ccb0b4b238a6221a1a37c3afa3000f12c57",
+    "06_inference/outputs/thesis_len1_40_workflow/design/ALL_SITES/top_candidates_all_sites.csv": "53c91fa77b30255832e1067e45db4b0db8c0ca5bdb300efd641cdadcae8ff6f4",
+    "06_inference/outputs/thesis_len1_40_workflow/design/design_summary.json": "f58bd19cdd6d906ee81c641b58f27d539a1f73d5928ea30337a4c0e1ce5db1ba",
+    "06_inference/outputs/ui_design/ALL_SITES/ranked_candidates_all_sites.csv": "099997d62402e6a4a7f8f98b38b4e911cbbbb815bb6062bee208b5954410b96a",
+    "06_inference/outputs/ui_design/ALL_SITES/top_candidates_all_sites.csv": "5988541183d45c2f4f488fcf15d90facb1bb90e4f820147cbb17937fab0637f6",
+    "06_inference/outputs/ui_design/design_summary.json": "23a348d8c5ea86e15455be68933b4fab2e5289698ed7ae7e77ee8c129250fea6",
+    "06_inference/outputs/ui_inference/designed_aptamers_thrombin.csv": "76bdc42f71e153569ad3dd90902df7263505527194223b556dc72af038ef6e5b",
+    "08_application/ui/science.py": "a8a872bd667b66a7343b2d89f6f7fcdc95de03ab2b0c51a0ae3d05b92289a84e",
+    "09_publication/exports/\u78a9\u58eb\u8ad6\u6587_2.pdf": "a0c7cddec095f359a5b2bf1477e9656537f93eafa9fc5d4e51093af2910049b5",
+    "09_publication/paper/analysis/structure_prediction_metrics_top_models.csv": "1b5fe8f44622effa39ee387b6f73247bd71f4a30e132c0bf9abaabec546da726"
+  },
+  "fit_sensitivity": {
+    "median_within_candidate_five_over_three": 11.795,
+    "n_paired_candidates": 6,
+    "range_five_over_three": [
+      1.0219,
+      15.5405
+    ],
+    "reversed_pairs": 4,
+    "tied_pairs": 0,
+    "total_pairs": 15
+  },
+  "historical_git_identity": {
+    "blob_sha256": {
+      "official_v3_hd1_final/ALL_SITES/all_site_summary.json": "e9e229aa2a26062ca7e5d4a0805dc7dee24ec1766148b201cbf413567c5dccc6",
+      "official_v3_hd1_final/ALL_SITES/ranked_candidates_all_sites.csv": "c9d84385b04ff753f0842192098a6c5e479f3c4fac7cb3b61b67548cf0314da2",
+      "official_v3_hd1_final/ALL_SITES/top_candidates_all_sites.csv": "8993ffc7d6b12c23cb44a1276e2285f8a5e130fabd7ed60a524995b60d95790b",
+      "official_v3_hd1_final/design_summary.json": "c2309cfddf3fba04c8b85513c0d97607512d483a48ddebbf64675c3e1cb63090",
+      "official_v3_hd22_final/ALL_SITES/all_site_summary.json": "4db46929d3099628445ad172263646a45afede71bcfa6a35d5799a0a8fca56eb",
+      "official_v3_hd22_final/ALL_SITES/ranked_candidates_all_sites.csv": "1a1dbd0b4f5b7f1810f107d1af3a7c302318a5067937102403a93633b4500481",
+      "official_v3_hd22_final/ALL_SITES/top_candidates_all_sites.csv": "26b6f5e639ac5f2c21a54b9082b4d43d992487a0355a5c8632899cef9f968aee",
+      "official_v3_hd22_final/design_summary.json": "be7c70bf2848068823657eb0a4f648c3dd990708805d1ab96c8c3e1184bc6f28"
+    },
+    "commit": "fcd3f8ae5616774c2be87bfaacffd40dfd2e18cd",
+    "distinct_union": 834,
+    "reference_matches": 6,
+    "reference_matches_in_shortlists": 6,
+    "runs": {
+      "official_v3_hd1_final": {
+        "checkpoint_digest_recorded": false,
+        "generator_version_as_recorded": "generator_dpo_official_v3",
+        "ranked_count": 398,
+        "reference_ids_in_ranked": [
+          "E1-1",
+          "E1-2",
+          "E1-3"
+        ],
+        "reference_ids_in_shortlist": [
+          "E1-1",
+          "E1-2",
+          "E1-3"
+        ],
+        "shortlist_count": 25
+      },
+      "official_v3_hd22_final": {
+        "checkpoint_digest_recorded": false,
+        "generator_version_as_recorded": "generator_dpo_official_v3",
+        "ranked_count": 436,
+        "reference_ids_in_ranked": [
+          "E2-1",
+          "E2-2",
+          "E2-3"
+        ],
+        "reference_ids_in_shortlist": [
+          "E2-1",
+          "E2-2",
+          "E2-3"
+        ],
+        "shortlist_count": 25
+      }
+    }
+  },
+  "reference": {
+    "table_3_sequences_confirmed": 6,
+    "table_6_paired_fits_confirmed": 6
+  },
+  "scope": "retrospective evidence only",
+  "site_evidence": {
+    "independently_confirmed_exosite_in_reviewed_sources": false,
+    "interpretation": "Exact historical identity is not physical confirmation of the design site.",
+    "source": "Author limitations, PDF pages 89 and 91; manually reviewed."
+  }
+}

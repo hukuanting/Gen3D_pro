@@ -1,0 +1,126 @@
+{
+  "bootstrap_draws_transfer": 20000,
+  "code_sha256": "b141fcf07b08b1f93babd80a22e05e064e4901f89b6714ed56dbc9d2edeb627d",
+  "endpoint": "availability of a positive numeric database field only",
+  "exploratory": true,
+  "mixed_publications_excluded": {
+    "train": 1,
+    "validation": 0
+  },
+  "post_hoc_thrombin_contrasts_minus_R1": {
+    "R2": {
+      "distinct_count_patterns": 1716,
+      "lower": -0.06711348541815657,
+      "mean_difference": 0.0027533380410039244,
+      "resamples": 823543,
+      "upper": 0.056073234558263775
+    },
+    "R3": {
+      "distinct_count_patterns": 1716,
+      "lower": -0.005934505089116081,
+      "mean_difference": 0.03488380675240196,
+      "resamples": 823543,
+      "upper": 0.08192541357424128
+    },
+    "R4": {
+      "distinct_count_patterns": 1716,
+      "lower": -0.00574015079894631,
+      "mean_difference": 0.009549564162270862,
+      "resamples": 823543,
+      "upper": 0.023312009917610083
+    },
+    "R5": {
+      "distinct_count_patterns": 1716,
+      "lower": 0.013585808737258783,
+      "mean_difference": 0.03828376609646867,
+      "resamples": 823543,
+      "upper": 0.06458334809541343
+    }
+  },
+  "protocol_sha256": "9f2c8e1f0cad96133076216780e7ff1f1472b53cb54d4acc9eefac620679ca48",
+  "seed": 20261212,
+  "source_sha256": "2545d2582fadc174c8382cc426108c69036eb48a6fcec22c470df0c0e4979f9b",
+  "study_sha256": "95ec48cd46012af767280afd9ca266dbbd34c543fc225e36eb4e982438829417",
+  "train": {
+    "ssDNA": {
+      "positive_numeric_rows": 471,
+      "publication_mean_rate": 0.8029644412671936,
+      "publications": 218,
+      "row_rate": 0.7313664596273292,
+      "rows": 644
+    },
+    "ssRNA": {
+      "positive_numeric_rows": 214,
+      "publication_mean_rate": 0.7622126436781609,
+      "publications": 116,
+      "row_rate": 0.654434250764526,
+      "rows": 327
+    }
+  },
+  "transfer": {
+    "ssDNA_to_ssRNA": {
+      "macro_brier": {
+        "destination_R1": 0.11957980581178412,
+        "destination_R5": 0.11265335580901914,
+        "source_R1": 0.11165688718453513,
+        "source_R5": 0.14009776769460558
+      },
+      "paired_source_R5_minus": {
+        "destination_R1": {
+          "difference": 0.020517961882821456,
+          "lower": -0.011316740621598514,
+          "upper": 0.04913744646763597
+        },
+        "destination_R5": {
+          "difference": 0.02744441188558645,
+          "lower": 0.0015634139304516999,
+          "upper": 0.051829131789985675
+        },
+        "source_R1": {
+          "difference": 0.028440880510070446,
+          "lower": -0.008026123739857236,
+          "upper": 0.060335648701800686
+        }
+      },
+      "test": {
+        "positive_numeric_rows": 85,
+        "publication_mean_rate": 0.8797979797979797,
+        "publications": 33,
+        "row_rate": 0.8333333333333334,
+        "rows": 102
+      }
+    },
+    "ssRNA_to_ssDNA": {
+      "macro_brier": {
+        "destination_R1": 0.16072326187782685,
+        "destination_R5": 0.16455882556825174,
+        "source_R1": 0.16204625425113897,
+        "source_R5": 0.1688222993842322
+      },
+      "paired_source_R5_minus": {
+        "destination_R1": {
+          "difference": 0.008099037506405397,
+          "lower": -0.00417958935717819,
+          "upper": 0.01938862830888745
+        },
+        "destination_R5": {
+          "difference": 0.004263473815980464,
+          "lower": -0.010629893634827503,
+          "upper": 0.021002987094358157
+        },
+        "source_R1": {
+          "difference": 0.006776045133093251,
+          "lower": -0.007129119726861549,
+          "upper": 0.02126468946964389
+        }
+      },
+      "test": {
+        "positive_numeric_rows": 186,
+        "publication_mean_rate": 0.7988208616780045,
+        "publications": 70,
+        "row_rate": 0.8051948051948052,
+        "rows": 231
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "n_samples": 717,
+  "n_targets": 224,
+  "top_model_correlations": [
+    {
+      "feature": "sasa_norm_mean",
+      "output": "model_kd_raw",
+      "n": 717,
+      "pearson": 0.14225451771147535,
+      "spearman": 0.17150866594501754,
+      "abs_spearman": 0.17150866594501754
+    },
+    {
+      "feature": "charge_mean",
+      "output": "model_kd_raw",
+      "n": 717,
+      "pearson": -0.10231276188501051,
+      "spearman": -0.10866686395559677,
+      "abs_spearman": 0.10866686395559677
+    },
+    {
+      "feature": "charge_contact_mean",
+      "output": "model_kd_raw",
+      "n": 717,
+      "pearson": -0.11514558642029676,
+      "spearman": -0.10525461619614138,
+      "abs_spearman": 0.10525461619614138
+    },
+    {
+      "feature": "sasa_norm_contact_mean",
+      "output": "model_kd_raw",
+      "n": 717,
+      "pearson": 0.11302891008158071,
+      "spearman": 0.1018271577318347,
+      "abs_spearman": 0.1018271577318347
+    },
+    {
+      "feature": "aromaticity_mean",
+      "output": "model_kd_raw",
+      "n": 717,
+      "pearson": 0.08053541239001581,
+      "spearman": 0.09376739682465812,
+      "abs_spearman": 0.09376739682465812
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "answer_sequence": "GGTTGGTGTGGTTGG",
+  "n_true_conditioned_sequences": 2,
+  "n_random_conditioned_sequences": 2,
+  "n_random_condition_graphs": 2,
+  "kmer_k": 3,
+  "hit_similarity_threshold": 0.7,
+  "best_true_edit_similarity": 0.4,
+  "best_random_edit_similarity": 0.19999999999999996,
+  "mean_true_edit_similarity": 0.33333333333333337,
+  "mean_random_edit_similarity": 0.19999999999999996,
+  "mean_true_kmer_jaccard": 0.38888888888888884,
+  "mean_random_kmer_jaccard": 0.0,
+  "true_hit_rate": 0.0,
+  "random_hit_rate": 0.0,
+  "mean_similarity_delta_true_minus_random": 0.13333333333333341,
+  "permutation_p_value": 0.2727272727272727,
+  "mannwhitney_p_value": 0.11033568095992341,
+  "interpretation": "This figure tests whether protein conditioning moves generation toward the known answer aptamer neighborhood. The strongest visual evidence is a true-conditioned best-so-far curve above the random-conditioned curve, plus a right-shifted similarity distribution or true-conditioned points clustering nearer the answer marker.",
+  "answer_graph_path": "C:\\Users\\User\\Desktop\\mLab\\code\\project\\data\\finetune\\finetune_feature_dataset_per_site\\graphs\\LIT__P00734_1_DNA_COMPLEX__S1.pt",
+  "target_length": 15,
+  "true_site_emb_shape": [
+    1,
+    35,
+    256
+  ],
+  "true_site_mask_shape": [
+    1,
+    35
+  ]
+}

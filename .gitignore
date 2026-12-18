@@ -1,5 +1,67 @@
+# Data and Models
+
+*.pt
+*.pth
+*.pdb
+*.cif
+
+# Small, deterministic fixtures used by the offline Streamlit demo and tests.
+!06_inference/inference_data/*.cif
+!09_publication/paper/paper_*/fold_paper_*_model_0.cif
+
+# Large research inputs are reproducible outputs, not repository source.
+09_publication/paper/**/msas/
+09_publication/paper/**/fold_*_full_data_*.json
+06_inference/inference_data/**/results/
+
+/third_party/fpocket-master/data/
+
+# Logs and Temporary Files
+*.log
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+wandb/
+tmp/
+**/_tmp_*/
+.ipynb_checkpoints/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Environment
+.env
+/.venv/
+venv/
+env/
+
+# Temp UI Uploads
+temp_ui_uploads/
+
+# Local presentation exports; publication figures inside tracked folders remain allowed.
+/*.pdf
+/*.pptx
+
+# Local artifacts only
+# Raw data stays local (the RCSB archive lives on drive D); only the downloader is shared.
+/01_raw_data/*
+!/01_raw_data/rcsb/
+/01_raw_data/rcsb/*
+!/01_raw_data/rcsb/download_pdb_complexes.py
+/03_training_data/
+/05_model_output/
+/06_inference/outputs/
+/09_publication/exports/
+/09_publication/figures/
+/archive/
+
+# Compressed structures and partial downloads never belong in git.
 data/
 *.cif.gz
 *.pdb.gz
 *.part
-__pycache__/
+
+# APBS writes this into the working directory.
+io.mc

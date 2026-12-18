@@ -1,0 +1,152 @@
+{
+  "audit": {
+    "discordant_repeated_groups": 3,
+    "no_identifier": 4,
+    "nonempty_but_not_positive_numeric": 0,
+    "related_or_copublished_excluded": 4,
+    "repeated_publication_serial_groups": 42,
+    "source_rows": 1495
+  },
+  "code_sha256": "95ec48cd46012af767280afd9ca266dbbd34c543fc225e36eb4e982438829417",
+  "endpoint": "positive numeric field recorded, not affinity or site identity",
+  "held_out_minus_constant_brier": {
+    "distinct_count_patterns": 1716,
+    "lower": 0.0,
+    "mean_difference": 0.0,
+    "resamples": 823543,
+    "upper": 0.0
+  },
+  "protocol_sha256": "fcee762f4e51fc219ca42901fe2ae4d944fdd7a63d07c184e540810e4f6f951a",
+  "rounds": {
+    "R1": {
+      "terms": [],
+      "test": {
+        "brier": 0.1826892992040993,
+        "log_loss": 0.5526913181930103,
+        "predicted_rate": 0.79772938350066,
+        "row_brier": 0.16000515569928708
+      },
+      "validation": {
+        "brier": 0.14537127576586628,
+        "log_loss": 0.4666964325534263,
+        "predicted_rate": 0.7977293835006615,
+        "row_brier": 0.1561634862347624
+      }
+    },
+    "R2": {
+      "terms": [
+        "year"
+      ],
+      "test": {
+        "brier": 0.1854426372451032,
+        "log_loss": 0.5560706459642126,
+        "predicted_rate": 0.7080624576770971,
+        "row_brier": 0.16667423650767801
+      },
+      "validation": {
+        "brier": 0.14682639938603403,
+        "log_loss": 0.4700763474529318,
+        "predicted_rate": 0.7990017065564184,
+        "row_brier": 0.1531699689745118
+      }
+    },
+    "R3": {
+      "terms": [
+        "journal"
+      ],
+      "test": {
+        "brier": 0.2175731059565012,
+        "log_loss": 0.6628555336982586,
+        "predicted_rate": 0.796576623903135,
+        "row_brier": 0.18839115814342114
+      },
+      "validation": {
+        "brier": 0.15002774055569673,
+        "log_loss": 0.4792606240899774,
+        "predicted_rate": 0.8009512727697058,
+        "row_brier": 0.1606366775370659
+      }
+    },
+    "R4": {
+      "terms": [
+        "volume"
+      ],
+      "test": {
+        "brier": 0.19223886336637014,
+        "log_loss": 0.5771831047377483,
+        "predicted_rate": 0.7588727734705735,
+        "row_brier": 0.17930341390037668
+      },
+      "validation": {
+        "brier": 0.1473481754166251,
+        "log_loss": 0.47069498877951416,
+        "predicted_rate": 0.787984850764037,
+        "row_brier": 0.1593536929260321
+      }
+    },
+    "R5": {
+      "terms": [
+        "year",
+        "journal",
+        "volume"
+      ],
+      "test": {
+        "brier": 0.22097306530056793,
+        "log_loss": 0.650138153733319,
+        "predicted_rate": 0.7135053911042262,
+        "row_brier": 0.2020954480693294
+      },
+      "validation": {
+        "brier": 0.1514892500238829,
+        "log_loss": 0.48446679288128924,
+        "predicted_rate": 0.7950450949515409,
+        "row_brier": 0.16074476887064748
+      }
+    }
+  },
+  "salt": "reporting-v1-20261212",
+  "source_sha256": "2545d2582fadc174c8382cc426108c69036eb48a6fcec22c470df0c0e4979f9b",
+  "split": {
+    "test": {
+      "positive_numeric_rows": 24,
+      "publication_mean_rate": 0.761904761904762,
+      "publications": 7,
+      "row_rate": 0.8,
+      "rows": 30
+    },
+    "train": {
+      "positive_numeric_rows": 781,
+      "publication_mean_rate": 0.79772938350066,
+      "publications": 376,
+      "row_rate": 0.719815668202765,
+      "rows": 1085
+    },
+    "validation": {
+      "positive_numeric_rows": 300,
+      "publication_mean_rate": 0.8245758073344279,
+      "publications": 116,
+      "row_rate": 0.8064516129032258,
+      "rows": 372
+    }
+  },
+  "test_publications_better_tied_worse": [
+    0,
+    7,
+    0
+  ],
+  "test_ssDNA": {
+    "positive_numeric_rows": 12,
+    "publication_mean_rate": 0.6111111111111112,
+    "publications": 3,
+    "row_rate": 0.7058823529411765,
+    "rows": 17
+  },
+  "test_unseen_journal_rows": 0,
+  "validation_choice": "R1",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "python": "3.10.19",
+    "scikit-learn": "1.7.2"
+  }
+}

@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Thrombin 結合證據能支持什麼結論？｜實測研究報告</title>
+<style>
+:root{--ink:#152f38;--teal:#006858;--mist:#e7f3ef;--navy:#193d50;--warm:#994916;--line:#d5dfdf;--dim:#50656c;--salt:#eef3f3;--bg:#fafbf9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.79 "Microsoft JhengHei","Noto Sans TC","PingFang TC",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#123544;color:#f7fcf9;border-top:6px solid #5cd8b6}
+.wrap{width:min(1100px,91%);margin:0 auto}
+header .wrap{padding:44px 0 40px}
+.eyebrow{font:600 12px/1.5 Arial,sans-serif;letter-spacing:.16em;color:#9ee1d1}
+h1,h2,h3,p{margin:0 0 16px}
+h1{font-size:clamp(29px,4.1vw,46px);letter-spacing:-.025em;line-height:1.3;margin:24px 0 18px}
+header p{max-width:875px;color:#d7ebe7;font-size:18px}
+header p:last-child{margin:0}
+nav{display:flex;gap:8px 26px;flex-wrap:wrap;padding:16px 0;font-size:14px;border-bottom:1px solid var(--line)}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--warm)}
+[hidden]{display:none!important}button,select{font:inherit}
+button{padding:7px 13px;background:white;color:var(--ink);border:1px solid #afc1c5;border-radius:5px;cursor:pointer}
+button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}
+:focus-visible{outline:3px solid #c48122;outline-offset:4px}
+section{padding:37px 0 30px;border-bottom:1px solid var(--line)}
+.num{color:var(--teal);font:700 14px/1 Arial,sans-serif;letter-spacing:.12em;margin-right:14px}
+h2{font-size:26px;line-height:1.4;letter-spacing:-.012em}
+h3{font-size:18px;color:var(--navy);margin:25px 0 10px}
+p{max-width:955px}
+small,.fine,figcaption{display:block;font-size:14px;line-height:1.7;color:var(--dim)}
+legend{font-weight:700}
+strong,b{font-weight:700}
+.call{margin:24px 0 16px;padding:18px 23px 4px;border-left:4px solid var(--teal);background:var(--mist)}
+.call.warn{border-color:#bd6429;background:#fff1e5}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
+.card,figure{background:white;border:1px solid var(--line);border-radius:8px;padding:22px;margin:0}
+.card{display:flex;flex-direction:column}
+.card .big{font:700 32px/1.2 Arial,sans-serif;color:var(--teal);margin:10px 0 12px;letter-spacing:-.025em}
+.card p{font-size:15px}
+.card a{margin-top:auto;font-size:14px}
+figure{margin:20px 0}
+figure h3{margin:0 0 16px}
+.strip{display:grid;grid-template-columns:repeat(30,1fr);gap:4px;height:31px}
+.strip i{border-radius:2px}
+ul.key{list-style:none;margin:12px 0 0;padding:0;display:flex;gap:12px 22px;flex-wrap:wrap;font-size:14px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+.good{background:#007565}.unres{background:#62849a}.range{background:#cc7631}.ic{background:#89689c}.none{background:#cad5da}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:7px;margin:14px 0 18px}
+table{width:100%;min-width:630px;border-collapse:collapse;background:white;font-size:14px}
+th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid #dce4e4}
+tr:last-child td{border-bottom:none}
+th{background:#eaf0f0;font-weight:700;color:var(--navy);white-space:nowrap}
+tbody tr:hover{background:#f6faf9}
+td.n,th.n{text-align:right}
+code{font:13px/1.7 Consolas,monospace;overflow-wrap:anywhere}
+.nowrap{white-space:nowrap}
+td.file{max-width:330px;overflow-wrap:anywhere}
+details{margin:12px 0}
+summary{cursor:pointer;color:var(--teal);font-weight:700;padding:7px 0}
+figcaption{margin-top:13px}
+.dotrow{display:grid;grid-template-columns:230px 1fr 190px;align-items:center;column-gap:22px;margin:16px 0}
+.dotrow .txt{text-align:right;line-height:1.5}
+.track{position:relative;height:44px;background:linear-gradient(to right,#e4ebeb 1px,transparent 1px) 0 0 / 20% 100%;border-right:1px solid #e4ebeb}
+.track .segment{height:5px;position:absolute;top:20px;background:var(--teal);border-radius:3px}
+.segment:before,.segment:after{content:"";position:absolute;width:2px;height:15px;top:-5px;background:var(--teal)}
+.segment:after{right:0}
+.track b{position:absolute;width:14px;height:14px;top:15px;margin-left:-7px;background:var(--teal);border-radius:50%;box-shadow:0 0 0 2px white}
+.axis{display:flex;justify-content:space-between;font:13px Arial;color:var(--dim)}
+.meter{display:grid;grid-template-columns:153px 1fr 166px;align-items:center;gap:14px;margin:8px 0;font-size:14px}
+.meter div{background:var(--salt);height:12px;border-radius:3px}
+.meter i{height:100%;background:#557e94;display:block;border-radius:3px}
+.meter i.conv{background:#ac561b}
+.meter strong{text-align:right}
+.tools{display:flex;gap:7px;flex-wrap:wrap;align-items:center;font-size:14px}
+#visible{margin-left:auto;color:var(--dim)}
+hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+footer{padding:25px 0 48px}
+@media(max-width:840px){
+.grid{grid-template-columns:1fr}.dotrow{grid-template-columns:1fr;gap:5px;margin:22px 0}.dotrow .txt{text-align:left}.axlabel{display:none}.dotrow:has(.axis){margin:10px 0}
+.meter{grid-template-columns:1fr 1fr;gap:4px}.meter div{grid-row:2;grid-column:1 / -1}.strip{gap:2px}
+}
+@page{size:A4;margin:14mm 14mm 16mm;
+ @bottom-left{content:"APTAGEN 3D     /     MEASUREMENT STUDY";font:8pt Arial;color:#546b76}
+ @bottom-right{content:counter(page) "    /    " counter(pages);font:8pt Arial;color:#546b76}
+}
+.print-only{display:none}
+@media print{
+body{font-size:10pt;color:#162f38;background:white}header{background:white;color:var(--ink);border-color:var(--teal)}
+header .wrap{padding:12px 0}header p,.eyebrow{font-size:10pt;color:var(--dim)}
+.wrap{width:100%}nav,.tools,footer a{display:none}section{padding:12px 0}
+h1{margin-top:10px;font-size:25pt}h2{font-size:16pt}h3{font-size:12pt}
+h1,h2,h3,summary{break-after:avoid}figure,.card,tr,.call{break-inside:avoid}
+tr[hidden]{display:table-row!important}details:not([open])>*:not(summary){display:block}
+.scroll{overflow:visible;border:none}table{font-size:8.5pt;min-width:0}td,th{padding:6px 7px}.fine,figcaption,small{font-size:9pt}
+.grid{grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.card{padding:11px}.card .big{font-size:20pt}.card p,.card a{font-size:9pt}
+.dotrow{display:grid;grid-template-columns:165px 1fr 132px;gap:12px;margin:9px 0}
+.axlabel{display:block}.dotrow .txt{text-align:right}
+.meter{grid-template-columns:135px 1fr 140px;gap:8px;margin:5px 0;font-size:9pt}
+.meter div{grid-row:auto;grid-column:auto}
+figure{padding:12px;margin:14px 0}
+#human,#pairs,#database,#review,#sources{break-before:page}
+summary{font-size:10pt}.key li{font-size:8pt}ul.key{gap:4px 12px}
+.tools{display:none!important}.scroll{margin:9px 0}p{margin-bottom:10px}
+.no-print,footer{display:none!important}
+.print-only{display:block}
+#human td,#human th{line-height:1.45;padding:4px 7px}
+#human td small{line-height:1.42}
+#human .call{margin:12px 0 0;padding:10px 15px 1px}
+#human figure{margin:9px 0}
+#database{line-height:1.5}
+#database .fine,#database figcaption{line-height:1.42;font-size:8.8pt}
+#database .card p{margin-bottom:3px}
+#database th,#database td{padding:3px 7px;line-height:1.42}
+#database h3{margin:13px 0 7px}
+#database figure h3{margin:1px 0 7px}
+#database .grid{margin:10px 0}
+#database figure{margin:9px 0}
+#database .newpage{break-before:page;margin-top:0;font-size:16pt}
+#database .categories td,#database .categories th{padding:5px 8px;font-size:9pt}
+#database hr{margin:10px 0}
+#sources code{font-size:8.5pt}
+#sources td{line-height:1.48}
+#sources{line-height:1.57}
+#sources .fine{margin:8px 0}
+#sources .scroll{margin-bottom:13px}
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}a{color:var(--teal)}
+}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap">
+<div class="eyebrow">APTAGEN 3D &nbsp; / &nbsp; MEASUREMENT STUDY &nbsp; / &nbsp; 2026.12.12</div>
+<h1>Thrombin 結合證據能支持什麼結論？</h1>
+<p>既有研究能分別證明某些分子占據不同位置，並量出它們與特定對照的結合差異。這兩種結論都受實驗材料與對照範圍限制，尚無法認證專案新生成序列的指定靶位專一性。</p>
+</div></header>
+<main class="wrap">
+<nav aria-label="研究章節"><a href="#direct">實測對照</a><a href="#human">Thrombin 逐篇核對</a><a href="#pairs">方法差異</a><a href="#database">全量核算</a><a href="#review">差異裁決</a><a href="#sources">來源與限制</a></nav>
+<section id="direct">
+<h2><span class="num">01</span>對照換了，專一性的結論也會改變</h2>
+<p>先看同一研究內的直接量測。對同一分子而言，以對照蛋白的表觀 Kd 除以目標的表觀 Kd，所得倍數只描述這組讀值。原文給下限時，比值也保留下限。</p>
+<div class="grid">
+<article class="card"><strong>人類 thrombin 與相關蛋白</strong><div class="big">&gt;1,000× <small>6 個相關蛋白各自的下限</small></div>
+<p>同一 RNA 與 6 個原文明列的相關蛋白相比，表觀 Kd 比值都大於 1,000。但以凝血酶原為對照時僅為 <b>10 倍</b>。這些比較共用同一目標值。</p>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3636572/">Bompiani 等，結果段與圖 2 ↗</a></article>
+<article class="card"><strong>位置的直接觀察</strong><div class="big">2<small>同一篇的三元複合體晶體結構</small></div>
+<p>同一蛋白可同時與兩個 DNA 分子在不同表面位置結合。解析度為 2.95 和 3.58 Å。這個結論限於原文的複合體，無法由此判斷其他分子是否排他地占據該位置。</p>
+<a href="https://academic.oup.com/nar/article/45/1/461/2605737">原文晶體結構與精修統計 ↗</a></article>
+<article class="card"><strong>另一篇 RNA 細胞研究</strong><div class="big">1 / 6<small>目標有讀值且對照也有讀值</small></div>
+<p>6 列在兩種方法下都有目標讀值。12 個對照格只有 1 個可定量，與同讀法的目標相比，表觀 Kd 為 2.87 倍。另外 11 格未檢出，沒有代入零。</p>
+<a href="https://iris.cnr.it/retrieve/7c575282-a2c7-486b-b9f3-d8d38b5c4e9d/i%20science%202020.pdf#page=7">Camorani 等，表 1 ↗</a></article>
+</div>
+<div class="call"><p><strong>同一分子跨物種的讀值也不同。</strong> White 等報告的人與豬來源兩個實測值相差 33.73 倍。資料庫的單一數值欄只保留第一個。這一列未納入下方人類單一來源組。<a href="https://doi.org/10.1006/mthe.2001.0495">核對圖 3 ↗</a></p></div>
+<h3>這份資料能否驗收指定靶位專一性？</h3>
+<p>尚不能。要把「在哪裡結合」和「與哪些對象相比更偏好目標」合為一個結論，證據必須來自同一材料。這裡的已發表結構、對照數值和專案新模型沒有這項對應關係。以下會逐項說明哪些觀察能核實，哪些仍留有缺口。</p>
+<p class="fine">本報告重算既有文獻的實測數據。各研究分開呈現，未進行新模型訓練、候選生成、折疊或新增濕實驗。</p>
+</section>
+<section id="human">
+<h2><span class="num">02</span>從 34 列 thrombin 追到 8 個可逐值核對的人類中心值</h2>
+<p>主表指定欄位中有 34 筆 thrombin，分屬 9 篇。排除兩筆牛、一筆大鼠及一筆混合來源後，剩下 7 篇、30 筆。24 筆有正數，扣除兩個取自同一範圍的中點，共 22 筆單一 Kd。</p>
+<figure>
+<h3>人類單一來源的 30 列</h3>
+<div class="strip" aria-hidden="true"><i class="good"></i><i class="good"></i><i class="good"></i><i class="good"></i><i class="good"></i><i class="good"></i><i class="good"></i><i class="good"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="unres"></i><i class="range"></i><i class="range"></i><i class="ic"></i><i class="ic"></i><i class="ic"></i><i class="none"></i><i class="none"></i><i class="none"></i></div>
+<ul class="key"><li><i class="good"></i>原文中心值吻合 <b>8</b></li><li><i class="unres"></i>中心值未逐筆確認 <b>14</b></li><li><i class="range"></i>區間中點 <b>2</b></li><li><i class="ic"></i>功能抑制 <b>3</b></li><li><i class="none"></i>未列 Kd <b>3</b></li></ul>
+<figcaption>每格一列，按證據類別排列。原文可核對 8/22（36.36%）。分子名稱、序列與位點沒有參與數值配對。這個比例只描述本次核對範圍。</figcaption>
+</figure>
+<div class="scroll"><table><thead><tr><th>原始文獻</th><th>全部列</th><th>人類列</th><th>有正數</th><th>單一值核對</th><th>判定依據</th></tr></thead><tbody>
+<tr><td><a class="nowrap" href="https://pubmed.ncbi.nlm.nih.gov/1741036/">Bock et al. 1992</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/1741036/">PMID 1741036</a></small></td><td class="n">2</td><td class="n">2</td><td class="n">2</td><td class="n">—</td><td>文獻提供一個跨樣本範圍。不能把兩個相同中點計作兩次量測。<small>Abstract</small></td></tr>
+<tr><td><a class="nowrap" href="https://academic.oup.com/nar/article-pdf/22/13/2619/7121989/22-13-2619.pdf#page=3">Kubik et al. 1994</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/7518917/">PMID 7518917</a></small></td><td class="n">4</td><td class="n">4</td><td class="n">4</td><td class="n">4 / 4</td><td>四個中心值可在原文找到。另有競爭實驗，不能推及其他材料。<small>pp. 2621–2622, Figs. 2–3</small></td></tr>
+<tr><td><a class="nowrap" href="https://academic.oup.com/nar/article-pdf/22/14/2817/6317576/22-14-2817.pdf#page=3">Latham et al. 1994</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/7519769/">PMID 7519769</a></small></td><td class="n">3</td><td class="n">3</td><td class="n">3</td><td class="n">3 / 3</td><td>採原文三個個體估計，不重計同頁的混合樣本。<small>p. 2819, text near Fig. 2</small></td></tr>
+<tr><td><a class="nowrap" href="https://pubmed.ncbi.nlm.nih.gov/8179629/">Bracht &amp; Schrör 1994</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/8179629/">PMID 8179629</a></small></td><td class="n">3</td><td class="n">3</td><td class="n">0</td><td class="n">—</td><td>摘要確認功能抑制終點。資料庫三筆為 IC50，未核得相同的逐筆濃度，均不換算為 Kd。<small>Abstract</small></td></tr>
+<tr><td><a class="nowrap" href="https://pubmed.ncbi.nlm.nih.gov/9368651/">Tasset et al. 1997</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/9368651/">PMID 9368651</a></small></td><td class="n">12</td><td class="n">12</td><td class="n">10</td><td class="n">0 / 10</td><td>摘要的約值對應到不只一列，沒有逐值認證。原文的競爭與交聯結果支持所研究分子之表位區別。<small>Abstract</small></td></tr>
+<tr><td><a class="nowrap" href="https://doi.org/10.1006/mthe.2001.0495">White et al. 2001</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/11735341/">PMID 11735341</a></small></td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">—</td><td>同列含兩個物種的量測，原文單位分別為 nM 和 pM。單一欄位只保留第一值，排除於人類單一來源組。<small>Results, Fig. 3</small></td></tr>
+<tr><td><a class="nowrap" href="https://pubmed.ncbi.nlm.nih.gov/12557236/">Liu et al. 2003</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/12557236/">PMID 12557236</a></small></td><td class="n">2</td><td class="n">0</td><td class="n">2</td><td class="n">2 / 2</td><td>牛來源的兩個數值可核對，未併入人類分析。<small>Abstract</small></td></tr>
+<tr><td><a class="nowrap" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1140078/">Kato et al. 2005</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/15914669/">PMID 15914669</a></small></td><td class="n">2</td><td class="n">2</td><td class="n">1</td><td class="n">1 / 1</td><td>原文有一個對得上的中心值，另一個只描述相對結合程度。另設的對照不屬於這兩筆。<small>Results, Fig. 9</small></td></tr>
+<tr><td><a class="nowrap" href="https://pubmed.ncbi.nlm.nih.gov/23374873/">Kasahara et al. 2013</a><br><small><a href="https://pubmed.ncbi.nlm.nih.gov/23374873/">PMID 23374873</a></small></td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td class="n">0 / 5</td><td>摘要只支持人類組的數量級，不能逐筆認證四筆人類與一筆大鼠的數值。<small>Abstract</small></td></tr>
+</tbody></table></div>
+<p class="fine">「全部列」「有正數」「單一值核對」涵蓋所有物種。同篇原文的明確數值須與該篇所有單一中心值逐一吻合，並保留重複次數。未取得 Tasset 與 Kasahara 的完整逐列原始表，因此兩篇合計 14 筆人類單一值仍未決。未決與未報告均不等於未結合。</p>
+<div class="call warn"><p><strong>原文的 25–200 nM 不構成兩個 112.5 nM 的量測。</strong> Bock 等原文報告跨樣本範圍。資料庫兩列均取算術中點，無法判定個別樣本讀值。<a href="https://pubmed.ncbi.nlm.nih.gov/1741036/">原始摘要 ↗</a></p></div>
+</section>
+<section id="pairs">
+<h2><span class="num">03</span>相同材料換一種讀法，數字相差多少？</h2>
+<p>逐對將較大值除以較小值，1 倍代表相同。只比較同文、同一組材料的兩種讀值。三組的分子、儀器與估計量不同，不能用列間的差異推斷分子類別優劣。</p>
+<figure>
+<h3>原文成對數值的差異倍數</h3>
+<div class="dotrow">
+<div><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8372783/">人類 thrombin · DNA ↗</a><small>APCE 與 FA · Hill Kₐ · 2 對</small></div>
+<div class="track" aria-hidden="true"><i class="segment" style="left:3.1386%;width:5.633900000000001%"></i><b style="left:6.0929%"></b></div>
+<div class="txt"><b>中位 1.24 倍</b><small>範圍 1.11–1.36 倍</small></div>
+</div>
+<div class="dotrow">
+<div><a href="https://iris.cnr.it/retrieve/7c575282-a2c7-486b-b9f3-d8d38b5c4e9d/i%20science%202020.pdf#page=7">細胞 · RNA ↗</a><small>比色法與流式細胞術 · 表觀 Kd · 6 對</small></div>
+<div class="track" aria-hidden="true"><i class="segment" style="left:0.4548%;width:11.6173%"></i><b style="left:7.0723%"></b></div>
+<div class="txt"><b>中位 1.28 倍</b><small>範圍 1.02–1.52 倍</small></div>
+</div>
+<div class="dotrow">
+<div><a href="https://www.mdpi.com/1422-0067/24/8/6952">螢光蛋白 · nanobody ↗</a><small>BLI 與 ITC · Kd · 3 對</small></div>
+<div class="track" aria-hidden="true"><i class="segment" style="left:23.1871%;width:66.5254%"></i><b style="left:48.6998%"></b></div>
+<div class="txt"><b>中位 5.41 倍</b><small>範圍 2.23–22.40 倍</small></div>
+</div>
+<div class="dotrow"><div class="axlabel"></div><div class="axis"><span>1×</span><span>2×</span><span>4×</span><span>8×</span><span>16×</span><span>32×</span></div><div class="axlabel"></div></div>
+<figcaption>橫軸每格加倍，線段是最小到最大觀察值，圓點是中位數。此處的區間為觀察範圍，未計算信賴區間。三篇研究分開呈現。圖中所有數值都可由原文表格重算。</figcaption>
+</figure>
+<h3>每一組比較納入了哪些讀值</h3>
+<p><strong>DNA 與 thrombin。</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8372783/">Mears 等表 2–4</a> 共 18 個 Hill 模型的半反應濃度。上圖採表 3 兩組材料，各一對 APCE 與 FA 讀值，一組方向較高，另一組相反。表 2 在五種情境下，同一材料的最大值與最小值分別相差 1.61 與 2.19 倍。表 4 的兩組配對相差 1.24 與 1.25 倍。這些資料共用材料，沒有當作多批獨立實驗，也沒有轉成微觀 Kd。</p>
+<p><strong>RNA 與細胞。</strong> <a href="https://iris.cnr.it/retrieve/7c575282-a2c7-486b-b9f3-d8d38b5c4e9d/i%20science%202020.pdf#page=7">Camorani 等表 1</a> 全部 8 列、4 欄中有 13 格數值、17 格未檢出、2 格未測。兩種方法都有目標數值的 6 列納入配對，另 2 列兩法皆未檢出。原文列的是三次獨立量測的平均值，無法從摘要數字還原逐次資料。</p>
+<p><strong>Nanobody 與螢光蛋白。</strong> <a href="https://www.mdpi.com/1422-0067/24/8/6952">原文表 2 與表 3</a> 合計 9 列，扣除 1 列其他蛋白和 2 列有額外結合分子的複合體，留下三組單獨抗體在相同蛋白的 BLI 與 ITC 量測。三對都相差至少兩倍，且差異方向並不一致。樣本只有一篇，無法拆開測法、標記、材料及擬合模型的影響。</p>
+<details><summary>展開核對 RNA 量測的書目與誤差欄位</summary>
+<p>同一 PMID 32222697 的 6 列，資料庫 DOI 尾碼為 100974，對應到<a href="https://pubmed.ncbi.nlm.nih.gov/32299055/">另一篇文章</a>。<a href="https://pubmed.ncbi.nlm.nih.gov/32222697/">PubMed 原始書目</a>與原文首頁給出 100979。主表文字沒有單位，獨立查閱原文表頭後方能確認為 nM。兩欄共 12 個中心值完全相符，12 個「±」後的數值有 11 個相同，另一個原文為 12.08，資料庫為 12。原檔維持原貌。</p>
+</details>
+</section>
+<section id="database">
+<h2><span class="num">04</span>1,495 列完整核算</h2>
+<p><a href="https://sites.utexas.edu/aptamerdatabase/">UTexas</a> 本機快照的 <code>Affinity</code> 是資料庫整理過的文字，<code>Kd (nM)</code> 是整理後的數值欄。兩欄可能同時有誤。以下比較兩欄的自洽程度，原始論文另做核對。</p>
+<div class="grid">
+<div class="card"><b>正數欄位中可做單一值核算</b><div class="big">965 / 1112</div><p>147 列有正數但缺單位、含多個值、量綱不同或不能解讀成單一 Kd。另有 382 格空白與 1 格 TBD。</p></div>
+<div class="card"><b>換算後精確相符</b><div class="big">918 / 965</div><p>47 列不完全一致。放寬至相差不超過 1.01 倍為 926 列，1.05 倍為 931 列。</p></div>
+<div class="card"><b>差異至少 10 倍</b><div class="big">32 / 965</div><p>分布在 20 篇。其中 25 列差至少 1,000 倍，跨 13 篇。倍數為對稱比值，不推定哪一欄有誤。</p></div>
+</div>
+<h3>單位與論文來源不能混在一起解讀</h3>
+<figure>
+<h3>兩欄相差至少 10 倍的比例</h3>
+<strong>主表全部可比紀錄</strong>
+<div class="meter"><span>需換算</span><div aria-hidden="true"><i class="conv" style="width:88.41463414634147%"></i></div><strong>29 / 164　17.68%</strong></div>
+<div class="meter"><span>換算係數為 1</span><div aria-hidden="true"><i class="" style="width:1.8726591760299625%"></i></div><strong>3 / 801　0.37%</strong></div>
+<hr><strong>同篇內有兩類單位</strong>
+<div class="meter"><span>需換算</span><div aria-hidden="true"><i class="conv" style="width:27.77777777777778%"></i></div><strong>1 / 18　5.56%</strong></div>
+<div class="meter"><span>換算係數為 1</span><div aria-hidden="true"><i class="" style="width:35.714285714285715%"></i></div><strong>1 / 14　7.14%</strong></div>
+<figcaption>四條共用 0–20% 尺度。第二組僅計入同一 PMID 同時有需換算與不需換算資料的論文，分母僅 32 列。百分比按列計。</figcaption>
+</figure>
+<p>在 393 篇可追溯 PMID 的論文中，只有 8 篇具備兩種單位情況。同篇內，換算組差異率較高 1 篇、較低 1 篇、持平 6 篇。每篇等權的差異率之差是 0 個百分點。兩類單位在不同文獻的分布很不平均，無法從整體比例推斷因果，樣本也不足以證明兩組等效。</p>
+<p>可比資料中，962 列有 PMID，另 3 列未納入論文層級分析。各篇內先算比例再等權平均，至少差 10 倍的比例為 3.77%。每次移除一篇再按剩餘列計算，比例介於 2.62% 和 3.37%。這是敏感度範圍。</p>
+<details open><summary>依原始單位核對</summary>
+<div class="scroll"><table><thead><tr><th>文字單位</th><th class="n">可比列</th><th class="n">精確一致</th><th class="n">有差異</th><th class="n">差 ≥10 倍</th><th class="n">差 ≥1,000 倍</th></tr></thead><tbody>
+<tr><td>M</td><td class="n">21</td><td class="n">19</td><td class="n">2</td><td class="n">2</td><td class="n">1</td></tr><tr><td>mM</td><td class="n">4</td><td class="n">4</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr><tr><td>nM</td><td class="n">799</td><td class="n">782</td><td class="n">17</td><td class="n">3</td><td class="n">0</td></tr><tr><td>nmol/l</td><td class="n">2</td><td class="n">2</td><td class="n">0</td><td class="n">0</td><td class="n">0</td></tr><tr><td>nmol/mL</td><td class="n">7</td><td class="n">0</td><td class="n">7</td><td class="n">7</td><td class="n">7</td></tr><tr><td>pM</td><td class="n">33</td><td class="n">28</td><td class="n">5</td><td class="n">4</td><td class="n">3</td></tr><tr><td>µM</td><td class="n">98</td><td class="n">83</td><td class="n">15</td><td class="n">15</td><td class="n">14</td></tr><tr><td>µmol/L</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0</td></tr></tbody></table></div>
+<p class="fine">十進位精確換算，以 nM 為基準。pM 乘 0.001，µM 及 µmol/L 乘 1,000，mM 乘 10⁶，M 乘 10⁹。nmol/mL 若按字面需乘 1,000。排除該單位全部 7 列，仍有 25/958 列至少差 10 倍。只取 DOI 一致者為 32/932，去掉近似符號者為 32/956。</p></details>
+<h3 class="newpage">每列只留一個數字時，哪些資訊不見了？</h3>
+<p><b>區間與上下限。</b> 11 篇中的 29 筆區間，數值欄有 15 筆等於算術中點、12 筆等於下端、2 筆等於幾何中點。另 5 筆單向界限，數值欄都等於邊界，失去不等號。只能判定相符的算術關係，無法由此推定整理者意圖。</p>
+<p><b>兩個讀值。</b> 24 篇的 54 列非混合樣本紀錄中，54 列都保留第一個值。其中 11 列第一個值較大。另有 11 列明示為混合樣本，重複同一對數值，已分開計數。不能視為 11 次獨立量測。</p>
+<p><b>兩種測量方法。</b> 當中 8 筆兩法均有明確單位，涉及 5 篇。配對倍數中位 3.78，範圍 1.43–48.18。7 對至少差 2 倍，2 對至少差 10 倍。各篇先取其中位數，再取 5 篇的中位數為 5.87 倍。這部分來自原始資料表的文獻摘錄，未把它當作方法效應或獨立的原文驗證。</p>
+<details><summary>逐類列出全部 1495 列，包含未報告的資料</summary>
+<div class="scroll categories"><table><thead><tr><th>互斥類別</th><th class="n">全表</th><th class="n">有正數</th><th class="n">無正數</th></tr></thead><tbody>
+<tr><td>單一中心值，量綱與單位明確</td><td class="n">967</td><td class="n">965</td><td class="n">2</td></tr><tr><td>未報告、不適用或待定</td><td class="n">286</td><td class="n">0</td><td class="n">286</td></tr><tr><td>缺濃度單位或附無法解析的註記</td><td class="n">70</td><td class="n">34</td><td class="n">36</td></tr><tr><td>其他終點，如 IC₅₀ 或 Ki</td><td class="n">46</td><td class="n">0</td><td class="n">46</td></tr><tr><td>雙情境、物種或結合成分</td><td class="n">40</td><td class="n">40</td><td class="n">0</td></tr><tr><td>區間</td><td class="n">29</td><td class="n">29</td><td class="n">0</td></tr><tr><td>混合樣本的兩個讀值</td><td class="n">11</td><td class="n">11</td><td class="n">0</td></tr><tr><td>僅定性敘述或概數</td><td class="n">8</td><td class="n">0</td><td class="n">8</td></tr><tr><td>兩方法，兩個值均附單位</td><td class="n">8</td><td class="n">8</td><td class="n">0</td></tr><tr><td>量綱不符</td><td class="n">7</td><td class="n">3</td><td class="n">4</td></tr><tr><td>雙相結合只列一個值</td><td class="n">6</td><td class="n">6</td><td class="n">0</td></tr><tr><td>兩方法，資料庫文字未列單位</td><td class="n">6</td><td class="n">6</td><td class="n">0</td></tr><tr><td>符號或單位含糊</td><td class="n">4</td><td class="n">3</td><td class="n">1</td></tr><tr><td>下限（大於某值）</td><td class="n">3</td><td class="n">3</td><td class="n">0</td></tr><tr><td>上限（小於某值）</td><td class="n">2</td><td class="n">2</td><td class="n">0</td></tr><tr><td>標為 Ka</td><td class="n">1</td><td class="n">1</td><td class="n">0</td></tr><tr><td>計算與實測混列</td><td class="n">1</td><td class="n">1</td><td class="n">0</td></tr><tr><td><b>總計</b></td><td class="n">1495</td><td class="n">1112</td><td class="n">383</td></tr></tbody></table></div></details>
+</section>
+<section id="review">
+<h2><span class="num">05</span>47 筆差異，逐篇回看原文</h2>
+<p>對全部 35 篇檢查原始摘要，有可用全文時加查相關表格或結果。核對依據是同一篇中的數值與量綱，且不得對到其他可比列。這裡只判斷數值能否對上，未驗證序列身分。</p>
+<div class="call"><p><strong>15 筆</strong>有明確中心值支持文字換算，<strong>1 筆</strong>原文數值在兩欄都未出現，<strong>7 筆</strong>僅數值欄符合原文範圍，剩餘 <strong>24 筆</strong>因概數、重複或證據不足而未決。這批數字沒有被回填到原始檔。</p></div>
+<p>例一，<a href="https://pubmed.ncbi.nlm.nih.gov/8604334/">原始摘要</a>報告 330 nM，文字欄一致，數值欄為 3,309。例二，<a href="https://pubmed.ncbi.nlm.nih.gov/29132030/">另一篇摘要</a>報告 34–128 nM。七列的數值欄都符合這個範圍，若按文字單位 nmol/mL 直譯，七列都超出。例三，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC102690/">原文表 2</a> 的五個數值中四個吻合文字換算，剩下一個 1.655 µM 與兩欄都不符。</p>
+<div class="tools" id="reviewTools" hidden role="group" aria-label="依證據類型篩選文獻">
+<button data-mode="all" aria-pressed="true">全部</button>
+<button data-mode="exact" aria-pressed="false">有逐值核對</button>
+<button data-mode="range" aria-pressed="false">範圍或量級</button>
+<button data-mode="open" aria-pressed="false">無逐值結論</button>
+<span id="visible" aria-live="polite"></span></div>
+<div class="scroll"><table id="reviews"><thead><tr><th>PMID</th><th>核對層級</th><th>證據判定</th><th>限制與註記</th></tr></thead><tbody>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/7508262/">7508262</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/7508262/">摘要 ↗</a></td><td>非唯一 1 筆</td><td>相同中心值在同篇資料列重複，無法由摘要唯一定位。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/8604334/">8604334</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/8604334/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/8951376/">8951376</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/8951376/">摘要 ↗</a></td><td>未決 1 筆</td><td>只到 pM 數量級，沒有可逐列核對的值。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/9035109/">9035109</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/9035109/">摘要 ↗</a></td><td>未決 1 筆</td><td>同文有多個量測與近似值，無法唯一對回。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/9245404/">9245404</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/9245404/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/9383430/">9383430</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/9383430/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/10908352/">10908352</a></td><td class="nowrap"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC102690/">摘要與表 2 ↗</a></td><td>兩欄均未對上 1 筆、文字欄換算值吻合 4 筆</td><td>原文五個數值中有四個吻合文字欄換算。剩下一個與兩欄皆不符。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/11101810/">11101810</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/11101810/">摘要 ↗</a></td><td>未決 1 筆</td><td>原論文摘要未列該值。未以專利或二次轉述代替。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/11128644/">11128644</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/11128644/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/11132628/">11132628</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/11132628/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="range"><td><a href="https://pubmed.ncbi.nlm.nih.gov/11677128/">11677128</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/11677128/">摘要 ↗</a></td><td>僅量級 1 筆</td><td>摘要給出約 10 µM 的量級，未逐筆列出中心值。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/15910755/">15910755</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/15910755/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/16083878/">16083878</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/16083878/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/19151784/">19151784</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/19151784/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/19246617/">19246617</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/19246617/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="range"><td><a href="https://pubmed.ncbi.nlm.nih.gov/19450981/">19450981</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/19450981/">摘要 ↗</a></td><td>僅量級 1 筆</td><td>原文標明數量級，未作精確值核對。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/21839787/">21839787</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/21839787/">摘要 ↗</a></td><td>未決 1 筆</td><td>摘要中的概數及範圍不足以唯一核對。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/23842900/">23842900</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/23842900/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/24129312/">24129312</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/24129312/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆、未決 2 筆</td><td>三個分歧中只有一個能在摘要逐值找到，保留另外兩個未決。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/25340286/">25340286</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/25340286/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/25436184/">25436184</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/25436184/">摘要 ↗</a></td><td>未決 1 筆</td><td>摘要所列數值並非這一筆，未作替代。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/26497223/">26497223</a></td><td class="nowrap"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4620443/">摘要與結果段 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/27613616/">27613616</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/27613616/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/28358012/">28358012</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/28358012/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/28501211/">28501211</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/28501211/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/28522308/">28522308</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/28522308/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/28787470/">28787470</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/28787470/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/28818557/">28818557</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/28818557/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/29101327/">29101327</a></td><td class="nowrap"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5670216/">摘要與表 1 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/29120623/">29120623</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/29120623/">摘要 ↗</a></td><td>未決 1 筆</td><td>摘要中的數值未足以判定此筆差異。</td></tr>
+<tr data-group="range"><td><a href="https://pubmed.ncbi.nlm.nih.gov/29132030/">29132030</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/29132030/">摘要 ↗</a></td><td>數值欄落在原文範圍 7 筆</td><td>原文只確認範圍及單位。七個數值欄均在範圍中，依文字欄單位直譯則全部超出。</td></tr>
+<tr data-group="open"><td><a href="https://pubmed.ncbi.nlm.nih.gov/29858057/">29858057</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/29858057/">摘要 ↗</a></td><td>未決 1 筆</td><td>未取得能區分兩欄的逐值證據。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/30396019/">30396019</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/30396019/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/30513671/">30513671</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/30513671/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>摘要記為表觀平衡常數，只比較文字轉換。</td></tr>
+<tr data-group="exact"><td><a href="https://pubmed.ncbi.nlm.nih.gov/31141341/">31141341</a></td><td class="nowrap"><a href="https://pubmed.ncbi.nlm.nih.gov/31141341/">摘要 ↗</a></td><td>文字欄換算值吻合 1 筆</td><td>有明確數值與量綱，核對中心值。</td></tr>
+</tbody></table></div>
+<p class="fine">篩選以論文為單位，部分列能核對的論文也列入「有逐值核對」。有數值的部分可重算，摘要及表格的內容判讀由人工閱讀完成，仍有轉錄與可取得性偏差。這 35 篇並非所有研究的隨機樣本，不能用來推算整體錯誤率。</p>
+</section>
+<section id="sources">
+<h2><span class="num">06</span>研究範圍、來源及重算</h2>
+<p>本機 <code>01_raw_data/finetune/raw</code> 內全部 7 個檔案逐一核算。全量指固定本機快照。原文回查範圍為主表中的全部 thrombin 文獻、全部有單一中心值分歧的文獻及上列比較研究。未宣稱涵蓋世界上所有結合研究。</p>
+<div class="scroll"><table><thead><tr><th>原始檔</th><th class="n">資料列</th><th>納入方式</th></tr></thead><tbody>
+<tr><td class="file"><code>UTexas_aptamer_database_with_uniprot_final_updated.xlsx</code></td><td class="n">452</td><td>對照工作表，無親和力欄</td></tr><tr><td class="file"><code>aptadb_aptamer.csv</code></td><td class="n">1293</td><td>無獨立 Kd 欄</td></tr><tr><td class="file"><code>aptadb_interaction.csv</code></td><td class="n">1350</td><td>無獨立 Kd 欄</td></tr><tr><td class="file"><code>aptagen_with_uniprot_and_pdb.csv</code></td><td class="n">267</td><td>單一 Kd 欄，單獨統計</td></tr><tr><td class="file"><code>aptamerbase_aptamers.csv</code></td><td class="n">2128</td><td>無獨立 Kd 欄</td></tr><tr><td class="file"><code>aptamerbase_experiments.csv</code></td><td class="n">16059</td><td>無獨立 Kd 欄</td></tr><tr><td class="file"><code>utexas_aptamers.csv</code></td><td class="n">1495</td><td>唯一具有文字與統一數值雙欄的主分析表</td></tr></tbody></table></div>
+<p><b>其他來源。</b> AptaGen 有 183 列單一正值，其中 162 列 nM、13 列 µM、8 列 pM。13 列的目標文字涉及 thrombin，其中 11 列有數字，未確認與主表互相獨立。AptaDB 內 38 列自由文字同時出現親和力相關字眼與數量字串，混有試劑及測試濃度，未計作 38 個結合量測。AptamerBase 的 outcome 欄有 15,784 個網址和 275 個空格。工作表只有交叉索引，以上皆未合併為新樣本。</p>
+<p><b>書目。</b> 透過 <a href="https://www.ncbi.nlm.nih.gov/books/NBK25501/">NCBI ESummary</a> 查詢 502 個明確 PMID，487 個有 DOI。可比的 1448 列中，1424 列一致，24 列衝突，涉及 9 個 PMID。其餘 5 列無明確 PMID、41 列本機無 DOI、1 列 PubMed 未給 DOI。全部 34 列 thrombin 書目一致。書目相符無法保證內容無誤。</p>
+<details><summary>列出發生書目衝突的 9 個 PMID</summary>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/10786843/">10786843</a>（2 列） · <a href="https://pubmed.ncbi.nlm.nih.gov/11478897/">11478897</a>（2 列） · <a href="https://pubmed.ncbi.nlm.nih.gov/11884639/">11884639</a>（3 列） · <a href="https://pubmed.ncbi.nlm.nih.gov/17929944/">17929944</a>（1 列） · <a href="https://pubmed.ncbi.nlm.nih.gov/21203916/">21203916</a>（2 列） · <a href="https://pubmed.ncbi.nlm.nih.gov/26678795/">26678795</a>（5 列） · <a href="https://pubmed.ncbi.nlm.nih.gov/32222697/">32222697</a>（6 列） · <a href="https://pubmed.ncbi.nlm.nih.gov/8523524/">8523524</a>（2 列） · <a href="https://pubmed.ncbi.nlm.nih.gov/9310370/">9310370</a>（1 列）</p></details>
+<p><b>可重現性。</b> 以 Python 3.10.19 標準函式庫進行確定性分析，無隨機抽樣、補值或模擬樣本。Jinja2 3.1.6 產生本頁。原始檔版本以 SHA-256 固定，程式會在主表內容變化時停止使用原快照的人工判讀。書目查詢日期依 UTC 為 2026-12-12。</p>
+<p><b>判讀界線。</b> 濃度型中心值、抑制終點、結構占位及對照蛋白上的測量回答不同問題。估計值並非原始儀器讀數。文獻對照組有限，且未提供跨研究一致的原始重複量測。未計算跨材料共同效應、顯著性或模型成功率。未對專案新生成材料取得實驗證據。</p>
+<p class="fine print-only">專案內的 results.json 提供每份來源檔及分析程式的 SHA-256。<br>本次數值結果　<code>e1c9f9470b27a30d366cb5bb3d94bd9612f301c610ccdd87618c9e4aa277f968</code></p>
+<details class="no-print"><summary>查看數值結果與七份來源的 SHA-256</summary>
+<p>results.json　<code>e1c9f9470b27a30d366cb5bb3d94bd9612f301c610ccdd87618c9e4aa277f968</code></p>
+<p><code>UTexas_aptamer_database_with_uniprot_final_updated.xlsx</code><br><code>55d1816e93ee22bdc7211dc61f5323651521134d83a45e0ebc35962f3fe2f25a</code></p><p><code>aptadb_aptamer.csv</code><br><code>9d3ab029d1de4408d2406051a68bc0e6da347ee1be1838aee9c938ca3f3fb464</code></p><p><code>aptadb_interaction.csv</code><br><code>6dbd97f20fa6f98d359d697713c43032d5a6a3c1a400d80ef28a150d676dff86</code></p><p><code>aptagen_with_uniprot_and_pdb.csv</code><br><code>d927bf8807818dad223686c17abe72942e9399d375a2e64de08acffe49978b85</code></p><p><code>aptamerbase_aptamers.csv</code><br><code>40b329551b225a29ee2c656cf6b59b98ff686a981968b856685cdc7c222a784c</code></p><p><code>aptamerbase_experiments.csv</code><br><code>2f6bd5dbfa9736e4066000e24af72a8d7823e6b82886ac25186459942f334853</code></p><p><code>utexas_aptamers.csv</code><br><code>2545d2582fadc174c8382cc426108c69036eb48a6fcec22c470df0c0e4979f9b</code></p></details>
+<p class="fine no-print">資料與計算分別見 <a href="../07_validation/measurement_research/primary.json">原文數值摘錄</a>、<a href="../07_validation/measurement_research/discrepancies.json">人工核對紀錄</a>、<a href="../07_validation/measurement_research/public_dois.json">書目快照</a>及<a href="../07_validation/measurement_research/results.json">全部結果</a>。</p>
+</section>
+<footer><a href="#top">回到頁首 ↑</a><p class="fine">本頁可離線閱讀。開啟原文連結時才需要網路。專案內的檔案連結需要保留資料夾結構。</p></footer>
+</main>
+<script>
+(function(){
+ const bar=document.getElementById('reviewTools'), buttons=Array.from(bar.querySelectorAll('button'));
+ const rows=Array.from(document.querySelectorAll('#reviews tbody tr'));
+ function filter(mode){
+   let n=0;
+   rows.forEach(row=>{row.hidden=mode!=='all' && row.dataset.group!==mode; if(!row.hidden) n++});
+   buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode)));
+   document.getElementById('visible').textContent='顯示 '+n+' / '+rows.length+' 篇';
+ }
+ buttons.forEach(btn=>btn.addEventListener('click',()=>filter(btn.dataset.mode)));
+ bar.hidden=false;
+ filter('all');
+ const expanded=[];
+ window.addEventListener('beforeprint',()=>{document.querySelectorAll('details:not([open])').forEach(el=>{el.open=true;expanded.push(el)})});
+ window.addEventListener('afterprint',()=>{expanded.forEach(el=>el.open=false);expanded.length=0});
+})();
+</script>
+</body>
+</html>

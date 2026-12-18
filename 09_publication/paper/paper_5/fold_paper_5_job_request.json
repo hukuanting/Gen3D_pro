@@ -1,0 +1,49 @@
+[{
+ "name": "paper_5",
+ "modelSeeds": [
+  "1916259746"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "TFGSGEADCGLRPLFEKKSLEDKTERELLESYIDGR",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "proteinChain": {
+    "sequence": "IVEGSDAEIGMSPWQVMLFRKSPQELLCGASLISDRWVLTAAHCLLYPPWDKNFTENDLLVRIGKHSRTRYERNIEKISMLEKIYIHPRYNWRENLDRDIALMKLKKPVAFSDYIHPVCLPDRETAASLLQAGYKGRVTGWGNLKETWTANVGKGQPSVLQVVNLPIVERPVCKDSTRIRITDNMFCAGYKPDEGKRGDACEGDSGGPFVMKSPFNNRWYQMGIVSWGEGCDRDGKYGFYTHVFRLKKWIQKVIDQFGE",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "GGTATCGTATCGTGGTGAGCAGGTGTTGGAGGAGATTGG",
+    "count": 1
+   }
+  },
+  {
+   "ion": {
+    "ion": "K",
+    "count": 2
+   }
+  },
+  {
+   "ion": {
+    "ion": "NA",
+    "count": 4
+   }
+  },
+  {
+   "ion": {
+    "ion": "CL",
+    "count": 6
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

@@ -1,0 +1,265 @@
+{
+  "reviewed": "2026-12-12",
+  "base_url": "https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+  "unit": "nM",
+  "scope": "All publication groups with a nonzero discrepancy between central Kd fields, irrespective of magnitude. Manual review of primary abstracts, selected full texts. Do not infer which material a number belongs to from numeric agreement.",
+  "publications": {
+    "7508262": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "not_unique",
+      "note": "相同中心值在同篇資料列重複，無法由摘要唯一定位。"
+    },
+    "8604334": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        330
+      ]
+    },
+    "8951376": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "只到 pM 數量級，沒有可逐列核對的值。"
+    },
+    "9035109": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "同文有多個量測與近似值，無法唯一對回。"
+    },
+    "9245404": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        2800
+      ]
+    },
+    "9383430": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "10908352": {
+      "rows": 5,
+      "scope": "Abstract + Table 2",
+      "decision": "mixed",
+      "note": "原文五個數值中有四個吻合文字欄換算。剩下一個與兩欄皆不符。",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC102690/",
+      "printed_nm": [
+        1446,
+        1236,
+        1655,
+        2946,
+        2786
+      ]
+    },
+    "11101810": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "原論文摘要未列該值。未以專利或二次轉述代替。"
+    },
+    "11128644": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "11132628": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "11677128": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "order_only",
+      "note": "摘要給出約 10 µM 的量級，未逐筆列出中心值。"
+    },
+    "15910755": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "16083878": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "19151784": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "19246617": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "19450981": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "order_only",
+      "note": "原文標明數量級，未作精確值核對。"
+    },
+    "21839787": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "摘要中的概數及範圍不足以唯一核對。"
+    },
+    "23842900": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "24129312": {
+      "rows": 3,
+      "scope": "Abstract",
+      "decision": "partial",
+      "note": "三個分歧中只有一個能在摘要逐值找到，保留另外兩個未決。",
+      "printed_nm": [
+        0.00172
+      ]
+    },
+    "25340286": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "25436184": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "摘要所列數值並非這一筆，未作替代。"
+    },
+    "26497223": {
+      "rows": 1,
+      "scope": "Abstract + Results",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        17.41
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4620443/"
+    },
+    "27613616": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        32.24
+      ]
+    },
+    "28358012": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "28501211": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "28522308": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        383.4
+      ]
+    },
+    "28787470": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "28818557": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        0.1076
+      ]
+    },
+    "29101327": {
+      "rows": 1,
+      "scope": "Abstract + Table 1",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        3
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5670216/"
+    },
+    "29120623": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "摘要中的數值未足以判定此筆差異。"
+    },
+    "29132030": {
+      "rows": 7,
+      "scope": "Abstract",
+      "decision": "range_only",
+      "note": "原文只確認範圍及單位。七個數值欄均在範圍中，依文字欄單位直譯則全部超出。",
+      "interval_nm": [
+        34,
+        128
+      ]
+    },
+    "29858057": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "no_conclusion",
+      "note": "未取得能區分兩欄的逐值證據。"
+    },
+    "30396019": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        47.71
+      ]
+    },
+    "30513671": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "numeric",
+      "note": "摘要記為表觀平衡常數，只比較文字轉換。",
+      "printed_nm": [
+        1100
+      ]
+    },
+    "31141341": {
+      "rows": 1,
+      "scope": "Abstract",
+      "decision": "numeric",
+      "note": "有明確數值與量綱，核對中心值。",
+      "printed_nm": [
+        57.66
+      ]
+    }
+  }
+}

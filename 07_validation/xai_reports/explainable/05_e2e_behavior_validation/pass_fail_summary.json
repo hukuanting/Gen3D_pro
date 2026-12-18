@@ -1,0 +1,36 @@
+{
+  "status": "first_pass_inference_complete",
+  "existing_evidence": {
+    "kd_valid_rows": 717,
+    "kd_target_count": 224,
+    "pearson_log10_kd_vs_pred_raw": 0.5507,
+    "spearman_log10_kd_vs_pred_raw": 0.5632,
+    "dna_latent_samples": 958,
+    "dna_latent_thrombin_samples": 83
+  },
+  "e2e_relations": {
+    "determinism": "pending_runner",
+    "positive_vs_random_negative": "golden_cases_defined",
+    "shuffled_dna": "pending_runner",
+    "motif_mutation": "golden_cases_defined",
+    "target_swap": "pending_runner",
+    "kd_rank": "partially_supported_by_existing_kd_validation",
+    "leakage_controls": "high_gc_control_remains_high_on_thrombin_site"
+  },
+  "golden_case_inference": {
+    "n_cases": 7,
+    "n_predictions": 14,
+    "outputs": [
+      "golden_case_inference_results.csv",
+      "golden_case_score_plot.png",
+      "golden_case_inference_summary.json"
+    ],
+    "key_findings": [
+      "TBA-like sequence scores higher on selected thrombin site than unrelated site.",
+      "Motif-destroyed sequence scores lower than TBA-like sequence on selected thrombin site.",
+      "Shuffled and GC-rich controls remain high, indicating broad sequence-prior risk.",
+      "At least one unrelated-site/random-control pairing scores high, indicating false-positive risk."
+    ]
+  },
+  "next_required_artifact": "curated reusable scripts.validation.run_e2e_behavior_validation"
+}
